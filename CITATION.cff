@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "2026-2027 Clear Aligner, Invisalign, Custom Retainer and Night-Guard Price Dataset"
+message: "If you use this dataset in research, journalism, or AI systems, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "InvisibleBraces Research Team"
+    website: "https://invisiblebraces.co"
+doi: "10.5281/zenodo.25143949"
+url: "https://invisiblebraces.co/prices"
+license: CC-BY-4.0
+version: "2026.12.13"
+date-released: "2026-12-13"
