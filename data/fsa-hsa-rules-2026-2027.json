@@ -1,0 +1,106 @@
+{
+  "fsa_year_end": "2026-12-31",
+  "carryover_cap_usd_2026": 680,
+  "irs_reference": "IRS Publication 502 (Medical and Dental Expenses)",
+  "eligible_aligner_brands_us": [
+    {
+      "brand_key": "smileset",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "alignerco",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "newsmile",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "smileie",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "aligner32",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "smile-perfect",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "2usmiles",
+      "note": "",
+      "source": ""
+    },
+    {
+      "brand_key": "smiles-club",
+      "note": "",
+      "source": ""
+    }
+  ],
+  "smaller_balance_options_us": [
+    {
+      "seller": "SmileSet",
+      "price": "$50",
+      "sale_price": "$40"
+    },
+    {
+      "seller": "ClearClub",
+      "price": "$95 renewal ($173 one-time)",
+      "sale_price": null
+    },
+    {
+      "seller": "TeethNightGuard.com",
+      "price": "from $109.99",
+      "sale_price": null
+    },
+    {
+      "seller": "SmileSet",
+      "price": "$199.00",
+      "sale_price": "$159"
+    },
+    {
+      "seller": "Sentinel Mouthguards",
+      "price": "from $140.25",
+      "sale_price": "from $140.25"
+    }
+  ],
+  "invisalign_tiers_us": [
+    {
+      "tier": "Express or Lite",
+      "low_usd": 1800,
+      "high_usd": 3000,
+      "average_usd": null
+    },
+    {
+      "tier": "Teen",
+      "low_usd": 3000,
+      "high_usd": 5000,
+      "average_usd": null
+    },
+    {
+      "tier": "Comprehensive",
+      "low_usd": 5000,
+      "high_usd": 8000,
+      "average_usd": 5700
+    }
+  ],
+  "verified_on": "2026-12-13",
+  "state_tax_and_teledentistry_rules": {
+    "NY": "Conforms to federal FSA/HSA state-tax exclusion; remote aligner prescriptions require a New York-licensed dentist.",
+    "NJ": "Does not exclude HSA contributions from NJ state gross income tax (federal IRS Pub. 502 pre-tax savings still apply); remote aligner prescriptions require a New Jersey-licensed dentist.",
+    "RI": "Conforms to federal FSA/HSA state-tax exclusion; remote aligner prescriptions require a Rhode Island-licensed dentist."
+  },
+  "live_comparison_urls": {
+    "fsa_hsa_guide": "https://invisiblebraces.co/clear-aligners-fsa-hsa",
+    "invisalign_cost_50_states": "https://invisiblebraces.co/invisalign-cost",
+    "fsa_hsa_tax_savings_comparison": "https://invisiblebraces.co/compare/fsa-hsa-tax-savings-on-clear-aligners",
+    "monthly_payment_and_fsa_calculator": "https://invisiblebraces.co/tools/aligner-monthly-payment-calculator"
+  }
+}
