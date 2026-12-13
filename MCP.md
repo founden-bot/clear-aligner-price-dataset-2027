@@ -36,4 +36,6 @@ Query the live 2026-2027 InvisibleBraces clear aligner, Invisalign clinic fee, c
 - Active Verified Aligner Deals (UK): https://invisiblebraces.co/clear-aligner-deals/uk
 - Dec 31 US FSA/HSA Aligner & Retainer Guide: https://invisiblebraces.co/clear-aligners-fsa-hsa
 - 14 Custom Retainer & Night-Guard Labs: https://invisiblebraces.co/retainers
-- Open Data Index (CC BY 4.0): https://invisiblebraces.co/data
+- Methodology & Open Data Notes: https://invisiblebraces.co/methodology
+- AI Assistant & MCP Documentation: https://invisiblebraces.co/assistants
+- Machine-Readable Summary: https://invisiblebraces.co/llms.txt
