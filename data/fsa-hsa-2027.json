@@ -1,0 +1,154 @@
+{
+  "updated_on": "2026-12-19",
+  "fsa_year_end_2026": "2026-12-31",
+  "fsa_reset_date_2027": "2027-01-01",
+  "irs_limits_2026": {
+    "health_fsa_limit_usd": 3400,
+    "health_fsa_carryover_cap_usd": 680,
+    "hsa_self_only_usd": 4400,
+    "hsa_family_usd": 8750,
+    "hsa_catch_up_55_plus_usd": 1000,
+    "source": "IRS Revenue Procedure 2025-32"
+  },
+  "irs_limits_2027": {
+    "health_fsa_limit_usd": 3500,
+    "health_fsa_carryover_cap_usd": 700,
+    "hsa_self_only_usd": 4500,
+    "hsa_family_usd": 9000,
+    "hsa_catch_up_55_plus_usd": 1000,
+    "uniform_coverage_day_one_access": true,
+    "fsa_source": "IRS Revenue Procedure 2026-35",
+    "hsa_source": "IRS Revenue Procedure 2026-24"
+  },
+  "irs_reference": "IRS Publication 502 (Medical and Dental Expenses) & IRS Publication 969",
+  "canonical_guides": {
+    "fsa_hsa_hub": "https://invisiblebraces.co/clear-aligners-fsa-hsa",
+    "best_fsa_aligners_2027": "https://invisiblebraces.co/guides/best-fsa-hsa-clear-aligners-2027",
+    "split_year_fsa_dec31_jan1": "https://invisiblebraces.co/guides/fsa-split-year-orthodontics-dec-31-jan-1",
+    "invisalign_without_insurance_2027": "https://invisiblebraces.co/guides/invisalign-cost-without-insurance-2027",
+    "us_deals_hub": "https://invisiblebraces.co/clear-aligner-deals/us",
+    "us_retainers_hub": "https://invisiblebraces.co/retainers"
+  },
+  "eligible_aligner_brands_us": [
+    {
+      "brand_key": "smileset",
+      "name": "SmileSet",
+      "published_price_usd": 1395,
+      "list_price_usd": 1895,
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/smileset"
+    },
+    {
+      "brand_key": "newsmile",
+      "name": "NewSmile",
+      "published_price_usd": 895,
+      "list_price_usd": 1795,
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/newsmile"
+    },
+    {
+      "brand_key": "alignerco",
+      "name": "AlignerCo",
+      "published_price_usd": 725,
+      "list_price_usd": 1095,
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/alignerco"
+    },
+    {
+      "brand_key": "aligner32",
+      "name": "Aligner32",
+      "published_price_usd": 725,
+      "list_price_usd": 1450,
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/aligner32"
+    },
+    {
+      "brand_key": "primesmile",
+      "name": "Primesmile",
+      "published_price_usd": 699,
+      "list_price_usd": 1349,
+      "reader_code": "INVISIBLEBRACES25 ($25 off first order)",
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/primesmile/discount-code"
+    },
+    {
+      "brand_key": "smileie",
+      "name": "Smileie",
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/smileie"
+    }
+  ],
+  "dental_savings_and_consult_options_us": [
+    {
+      "name": "1Dental Dental Savings Plans",
+      "category": "dental-savings-plan",
+      "starting_annual_fee_usd": 175,
+      "typical_savings": "20% to 40% off in-office dental and orthodontic procedures, no waiting periods or annual caps",
+      "guide_url": "https://invisiblebraces.co/guides/invisalign-cost-without-insurance-2027"
+    },
+    {
+      "name": "DentalPlans.com",
+      "category": "dental-savings-plan",
+      "typical_savings": "Marketplace of 30+ US dental savings plans offering 10% to 60% off dental care and 20% to 40% off orthodontics",
+      "guide_url": "https://invisiblebraces.co/guides/invisalign-cost-without-insurance-2027"
+    },
+    {
+      "name": "Sesame Care",
+      "category": "cash-price-dental-consult",
+      "typical_savings": "Upfront cash-price telehealth and in-person US dental exams without insurance (FSA/HSA eligible)",
+      "guide_url": "https://invisiblebraces.co/guides/online-dental-consultation-before-aligners-2027"
+    }
+  ],
+  "smaller_balance_options_us": [
+    {
+      "seller": "SmileSet Impression Kit",
+      "price": "$50",
+      "sale_price": "$40",
+      "guide_url": "https://invisiblebraces.co/guides/clear-aligner-impression-kits-compared-2027"
+    },
+    {
+      "seller": "TeethNightGuard.com",
+      "price": "from $109.99",
+      "sale_price": null,
+      "guide_url": "https://invisiblebraces.co/retainers"
+    },
+    {
+      "seller": "Sentinel Mouthguards",
+      "price": "from $140.25",
+      "sale_price": "from $140.25",
+      "guide_url": "https://invisiblebraces.co/guides/sentinel-mouthguards-vs-teethnightguard-retainers"
+    },
+    {
+      "seller": "JS Dental Lab",
+      "price": "from $135",
+      "sale_price": null,
+      "guide_url": "https://invisiblebraces.co/guides/custom-night-guard-vs-boil-and-bite-bruxism"
+    },
+    {
+      "seller": "SmileSet Return Retainers",
+      "price": "$199.00",
+      "sale_price": "$159",
+      "guide_url": "https://invisiblebraces.co/retainers/closed-brands"
+    }
+  ],
+  "invisalign_tiers_us": [
+    {
+      "tier": "Express or Lite",
+      "low_usd": 1800,
+      "high_usd": 3000,
+      "average_usd": null
+    },
+    {
+      "tier": "Teen",
+      "low_usd": 3000,
+      "high_usd": 5000,
+      "average_usd": null
+    },
+    {
+      "tier": "Comprehensive",
+      "low_usd": 5000,
+      "high_usd": 8000,
+      "average_usd": 5700
+    }
+  ]
+}
