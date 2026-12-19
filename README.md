@@ -11,6 +11,10 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 - **[2027 US Dental Savings Plans vs Dental Insurance for Orthodontics](./guides/us-dental-savings-plans-vs-insurance-orthodontics-2027.md)**: How annual dental savings plans (1Dental from $175/yr, DentalPlans.com 20% to 40% off orthodontics) and cash-price dental exams (Sesame Care) avoid 12-month insurance waiting periods and lifetime orthodontic caps.
 - **[2027 US Custom Retainers, Night Guards & Anti-Snoring Price Benchmark](./guides/us-custom-retainers-night-guards-price-benchmark-2027.md)**: Direct US lab pricing (TeethNightGuard.com, Sentinel Mouthguards, JS Dental Lab, SmileSet Return Retainers, Smile Brilliant, DentaRight, Reviv, SnoreLessNow) vs $300 to $800 dentist office markups.
 
+- **[2027 Former SmileDirectClub & Byte Patients: Retainers & Active Alternatives](./guides/smiledirectclub-byte-retainers-alternatives-2027.md)**: Direct lab retainer replacements ($140 to $270, incl. SmileSet Return Retainers) and active US relapse touch-up brands.
+- **[2027 US Anti-Snoring Mouthpieces & Bruxism Night Guards Guide](./guides/us-anti-snoring-mouthpieces-bruxism-guards-2027.md)**: MAD vs TRD anti-snoring appliances ($48 to $150) and custom US lab night guards ($110 to $180 vs $400 to $900 dentist markups).
+- **[2027 US Clear Aligner Monthly Financing & Nighttime Aligners Guide](./guides/us-clear-aligner-monthly-financing-nighttime-2027.md)**: Published US monthly plans from $31/mo to $87/mo, 0% APR financing math, and nighttime vs 22-hour wear comparisons.
+
 ## Machine-Readable Data Files (`data/`)
 
 - `data/brands-2027.csv`: 87 clear aligner brands (active vs closed/discontinued such as SmileDirectClub and Byte), markets, supervision model, duration, and retainer policies.
@@ -26,7 +30,8 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 - **Interactive 2-Year Cost & FSA/HSA Calculator:** https://invisiblebraces.co/tools/aligner-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Monthly Payment Calculator:** https://invisiblebraces.co/tools/aligner-monthly-payment-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Complete AI Reference (`/llms-full.txt`):** https://invisiblebraces.co/llms-full.txt
-- **Public Zero-Auth MCP Server:** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
+- **RSS 2.0 Feed (2027 Guides & Deals):** https://invisiblebraces.co/feed.xml
+- **Public Zero-Auth MCP Server (Official MCP Registry v1.0.2):** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
 
 ## License
 
