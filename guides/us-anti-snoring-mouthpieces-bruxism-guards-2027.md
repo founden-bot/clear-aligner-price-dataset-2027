@@ -8,6 +8,7 @@ Verified December 19, 2026 by [InvisibleBraces](https://invisiblebraces.co/?utm_
 - **Custom Lab Bruxism Night Guards:** Protect teeth from nighttime grinding and clenching without advancing the jaw. US dentist offices charge **$400 to $900**; direct US dental labs charge **$110 to $180** (FSA/HSA eligible under the 2027 $3,500 Health FSA reset).
 
 ## 2027 Verified US Direct Pricing Table
+
 | Brand / Lab | Appliance Type | Published US Price | Guide |
 | :--- | :--- | :--- | :--- |
 | **TeethNightGuard.com** | Custom lab bruxism night guard | From **$109.99** | [Sentinel vs TeethNightGuard](https://invisiblebraces.co/guides/sentinel-mouthguards-vs-teethnightguard-retainers?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) |
