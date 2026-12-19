@@ -4,6 +4,8 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 
 ## 2027 US Buyer Reference Guides (Updated December 19, 2026)
 
+- **[Full 2027 US Clear Aligner, Dental Savings & January 1 FSA/HSA Reset Price Report (HTML)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/reports/2027-us-clear-aligner-fsa-hsa-report.html)**: Formatted two-page 2027 consumer benchmark report with verified US aligner pricing, $3,500 FSA / $4,500-$9,000 HSA reset rules, dental savings plans, and direct retainer labs.
+
 - **[January 2027 US FSA & HSA Clear Aligner Reset Guide](./guides/january-2027-fsa-hsa-clear-aligner-reset-guide.md)**: Official IRS 2027 limits ($3,500 Health FSA / $700 carryover under Rev. Proc. 2026-35; $4,500 self-only / $9,000 family HSA under Rev. Proc. 2026-24), Day-1 uniform coverage rule, split-year Dec 31 + Jan 1 strategy, and eligible US brands.
 - **[2027 US Clear Aligner Price Comparison](./guides/us-clear-aligner-price-comparison-2027.md)**: Side-by-side verified prices for Invisalign ($1,800 to $8,000), SmileSet ($1,395), NewSmile ($895), AlignerCo ($725), Aligner32 ($725), Primesmile ($699; $25 off with `INVISIBLEBRACES25`), and CandidPro.
 - **[2027 US Dental Savings Plans vs Dental Insurance for Orthodontics](./guides/us-dental-savings-plans-vs-insurance-orthodontics-2027.md)**: How annual dental savings plans (1Dental from $175/yr, DentalPlans.com 20% to 40% off orthodontics) and cash-price dental exams (Sesame Care) avoid 12-month insurance waiting periods and lifetime orthodontic caps.
