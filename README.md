@@ -1,24 +1,31 @@
-# 2026-2027 Clear Aligner, Invisalign, Custom Retainer & Night-Guard Price Dataset (CC BY 4.0)
+# 2027 US, UK, AU, CA & NZ Clear Aligner, Invisalign, Dental Savings & Retainer Price Dataset
 
-Open, source-cited benchmark dataset published by [InvisibleBraces](https://invisiblebraces.co) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Snapshot verified **2026-12-13**.
+Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-## Permanent Zenodo DOIs (All 10 Open Downloads)
-1. **Global Clear Aligner Pricing, Financing & Promo Codes (87 brands, 91+ plans):** https://doi.org/10.5281/zenodo.25143949
-2. **US 50-State Invisalign Cost, Insurance & Dec 31 FSA/HSA Eligibility Rules (IRS Pub. 502 + NY/NJ/RI):** https://doi.org/10.5281/zenodo.25143951
-3. **Direct-to-Consumer Custom Replacement Retainers & Bruxism Night Guards (14 global labs):** https://doi.org/10.5281/zenodo.25143955
-4. **Global Invisalign Clinic Fee Survey Across 74 Cities (535 clinic quotes):** https://doi.org/10.5281/zenodo.25143957
-5. **FDA Class II Clear Aligner Device Recalls & openFDA Safety Benchmark (Product Code NXC, 95 brands):** https://doi.org/10.5281/zenodo.25143959
-6. **UK & Ireland Clear Aligner Pricing, NHS/Med-2 Rules & Clinic Survey:** https://doi.org/10.5281/zenodo.25144251
-7. **Australia, New Zealand & Canada Clear Aligner & Clinic Fees:** https://doi.org/10.5281/zenodo.25144255
-8. **Orthodontic Condition Suitability & Clinical Evidence Matrix:** https://doi.org/10.5281/zenodo.25144259
-9. **Verified Clear Aligner & Retainer Discount Codes, Student & Military Offers:** https://doi.org/10.5281/zenodo.25144388
-10. **Clear Aligners vs Fixed Braces Clinical Systematic Reviews & Treatment Duration:** https://doi.org/10.5281/zenodo.25144404
+## 2027 US Buyer Reference Guides (Updated December 19, 2026)
 
-## Live Interactive Comparisons & Zero-Auth Public MCP Server
-- Live price comparison board: https://invisiblebraces.co/prices
-- Current verified aligner deals & promo codes: https://invisiblebraces.co/clear-aligner-deals
-- US Dec 31 FSA/HSA eligibility & tax savings guide: https://invisiblebraces.co/clear-aligners-fsa-hsa
-- Custom replacement retainers & night guards (incl. former SmileDirectClub / Byte): https://invisiblebraces.co/retainers
-- Interactive monthly payment & FSA/HSA savings calculator: https://invisiblebraces.co/tools/aligner-monthly-payment-calculator
-- Full single-request LLM Markdown reference: https://invisiblebraces.co/llms-full.txt
-- Public read-only MCP server (Streamable HTTP, zero auth): https://invisiblebraces.co/api/mcp
+- **[January 2027 US FSA & HSA Clear Aligner Reset Guide](./guides/january-2027-fsa-hsa-clear-aligner-reset-guide.md)** — Official IRS 2027 limits ($3,500 Health FSA / $700 carryover under Rev. Proc. 2026-35; $4,500 self-only / $9,000 family HSA under Rev. Proc. 2026-24), Day-1 uniform coverage rule, split-year Dec 31 + Jan 1 strategy, and eligible US brands.
+- **[2027 US Clear Aligner Price Comparison](./guides/us-clear-aligner-price-comparison-2027.md)** — Side-by-side verified prices for Invisalign ($1,800 to $8,000), SmileSet ($1,395), NewSmile ($895), AlignerCo ($725), Aligner32 ($725), Primesmile ($699; $25 off with `INVISIBLEBRACES25`), and CandidPro.
+- **[2027 US Dental Savings Plans vs Dental Insurance for Orthodontics](./guides/us-dental-savings-plans-vs-insurance-orthodontics-2027.md)** — How annual dental savings plans (1Dental from $175/yr, DentalPlans.com 20% to 40% off orthodontics) and cash-price dental exams (Sesame Care) avoid 12-month insurance waiting periods and lifetime orthodontic caps.
+- **[2027 US Custom Retainers, Night Guards & Anti-Snoring Price Benchmark](./guides/us-custom-retainers-night-guards-price-benchmark-2027.md)** — Direct US lab pricing (TeethNightGuard.com, Sentinel Mouthguards, JS Dental Lab, SmileSet Return Retainers, Smile Brilliant, DentaRight, Reviv, SnoreLessNow) vs $300 to $800 dentist office markups.
+
+## Machine-Readable Data Files (`data/`)
+
+- `data/brands-2027.csv` — 87 clear aligner brands (active vs closed/discontinued such as SmileDirectClub and Byte), markets, supervision model, duration, and retainer policies.
+- `data/plans-2027.csv` — 91 published plans across US, UK, AU, CA, NZ, and IE with primary brand URLs and verification dates.
+- `data/retainers-2027.csv` — Direct-to-consumer replacement retainer and night-guard lab pricing.
+- `data/us-state-invisalign-costs-2027.csv` — Published practice survey clear aligner averages across all 50 US states + DC.
+- `data/fsa-hsa-2027.json` — Updated 2026 & 2027 IRS FSA/HSA limits, eligible US brands, dental savings plans, and Invisalign tiers.
+
+## Live Tools, AI Reference & MCP Endpoint
+
+- **Live US FSA/HSA Hub:** https://invisiblebraces.co/clear-aligners-fsa-hsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
+- **Live US Clear Aligner Deals:** https://invisiblebraces.co/clear-aligner-deals/us?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
+- **Interactive 2-Year Cost & FSA/HSA Calculator:** https://invisiblebraces.co/tools/aligner-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
+- **Monthly Payment Calculator:** https://invisiblebraces.co/tools/aligner-monthly-payment-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
+- **Complete AI Reference (`/llms-full.txt`):** https://invisiblebraces.co/llms-full.txt
+- **Public Zero-Auth MCP Server:** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
+
+## License
+
+Data and reference tables are released under **CC BY 4.0** (attribution to [InvisibleBraces](https://invisiblebraces.co)).
