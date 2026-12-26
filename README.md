@@ -57,3 +57,7 @@ Data and reference tables are released under **CC BY 4.0** (attribution to [Invi
 - **[`data/us-uk-clinic-vouchers-2027.csv`](data/us-uk-clinic-vouchers-2027.csv)**: 11 verified 4.0+ star US and UK Invisalign/aligner clinic vouchers across 9 metros.
 
 - **Zenodo DOI (January 1, 2027 US/UK/Canada Dental Reset & 12 Clinic Vouchers Dataset, CC BY 4.0):** [10.5281/zenodo.25646448](https://doi.org/10.5281/zenodo.25646448) ([Zenodo record](https://zenodo.org/records/25646448))
+
+
+### US & UK Teeth Whitening Cost vs FSA/HSA Eligibility (Dec 26 to Jan 5, 2027)
+- [US & UK Teeth Whitening Cost vs FSA/HSA Benchmark Guide](guides/us-uk-teeth-whitening-cost-fsa-hsa-2027.md) ([live HTML](https://founden-bot.github.io/clear-aligner-price-dataset-2027/guides/us-uk-teeth-whitening-cost-fsa-hsa-2027.html)) and [raw CSV](data/us-uk-teeth-whitening-prices-2027.csv): IRS Pub. 502 cosmetic whitening exclusion vs eligible aligners/retainers, US dentist ($605 avg) vs custom mail trays (TeethNightGuard $109.99 w/ `INVISIBLEBRACES`, Smile Brilliant $149.95) and kits (SNOW, Auraglow, Hismile), and UK 90-clinic median (£390 home / £629 in-chair) vs SleepPro (£91.50), Venneir (£69.95+), and Spotlight Oral Care (`DEALSTRIPS`).
