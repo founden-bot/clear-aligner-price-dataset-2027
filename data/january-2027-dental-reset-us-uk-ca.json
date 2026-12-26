@@ -1,0 +1,106 @@
+{
+  "dataset": "January 1, 2027 US, UK & Canada Dental Benefit Reset, Clear Aligner, Retainer & Clinic Voucher Benchmarks",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "InvisibleBraces",
+  "publisher_url": "https://invisiblebraces.co",
+  "verified_on": "2026-12-26",
+  "markets": {
+    "US": {
+      "reset_event": "January 1, 2027 IRS Health FSA ($3,500, full election available day one under Pub 969 uniform coverage), HSA ($4,500 self / $9,000 family, +$1,000 age 55+), Limited-Purpose FSA + HSA dual stacking, and employer dental insurance annual/lifetime orthodontic resets",
+      "official_sources": [
+        "IRS Revenue Procedure 2026-35 ($3,500 Health FSA, $700 carryover)",
+        "IRS Revenue Procedure 2026-24 ($4,500 self / $9,000 family HSA)",
+        "IRS Publication 502 & Publication 969"
+      ],
+      "clinic_invisalign_benchmark_usd": {
+        "comprehensive_range": [5000, 8000],
+        "comprehensive_average": 5700,
+        "carecredit_national_average": 5108,
+        "express_lite_range": [1800, 3000]
+      },
+      "direct_aligners_verified_dec_2026": [
+        { "brand": "Primesmile", "dual_arch_usd": 674, "single_arch_usd": 550, "list_usd": 1349, "code": "INVISIBLEBRACES25", "fsa_hsa": true, "after_24pct_pretax_usd": 512, "url": "https://invisiblebraces.co/brands/primesmile/discount-code" },
+        { "brand": "Smileie", "dual_arch_usd": 679, "single_arch_usd": 529, "night_dual_usd": 829, "fsa_hsa": true, "after_24pct_pretax_usd": 516, "url": "https://invisiblebraces.co/brands/smileie" },
+        { "brand": "AlignerCo", "dual_arch_usd": 695, "night_dual_usd": 895, "list_usd": 1095, "fsa_hsa": true, "after_24pct_pretax_usd": 528, "url": "https://invisiblebraces.co/brands/alignerco" },
+        { "brand": "Aligner32", "dual_arch_usd": 725, "list_usd": 1450, "fsa_hsa": true, "after_24pct_pretax_usd": 551, "url": "https://invisiblebraces.co/brands/aligner32" },
+        { "brand": "NewSmile", "dual_arch_usd": 895, "night_dual_usd": 995, "list_usd": 1795, "fsa_hsa": true, "after_24pct_pretax_usd": 680, "url": "https://invisiblebraces.co/brands/newsmile" },
+        { "brand": "2USmiles", "dual_arch_usd": 1195, "night_dual_usd": 1345, "fsa_hsa": true, "after_24pct_pretax_usd": 908, "url": "https://invisiblebraces.co/brands/2usmiles" },
+        { "brand": "SmileSet", "dual_arch_usd": 1256, "list_usd": 1895, "code": "SmileHoliday", "fsa_hsa": true, "after_24pct_pretax_usd": 955, "url": "https://invisiblebraces.co/brands/smileset" },
+        { "brand": "Smiles Club", "dual_arch_usd": 1599, "list_usd": 2199, "code": "1599INVIS", "fsa_hsa": true, "after_24pct_pretax_usd": 1215, "url": "https://invisiblebraces.co/brands/smiles-club/discount-code" }
+      ],
+      "retainers_and_night_guards_verified_dec_2026": [
+        { "seller": "JS Dental Lab", "product": "Custom clear retainers (upper + lower)", "price_usd": 189, "single_arch_usd": 149, "fsa_hsa": true, "url": "https://invisiblebraces.co/retainers" },
+        { "seller": "Sentinel Mouthguards", "product": "Custom Essix Plus clear retainers (set)", "price_usd": 245, "fsa_hsa": true, "url": "https://invisiblebraces.co/retainers" },
+        { "seller": "TeethNightGuard.com", "product": "Custom orthodontic retainers (set)", "price_usd": 269.99, "fsa_hsa": true, "url": "https://invisiblebraces.co/retainers" },
+        { "seller": "Cheeky", "product": "Custom clear retainer (single / set)", "price_usd": 238, "dual_arch_usd": 262, "fsa_hsa": true, "url": "https://invisiblebraces.co/retainers" },
+        { "seller": "Smile Brilliant", "product": "Custom-fitted dental night guards", "price_usd": 148.95, "fsa_hsa": true, "url": "https://invisiblebraces.co/retainers/night-guards" }
+      ],
+      "in_person_savings_and_booking": [
+        { "name": "Zocdoc", "type": "Local US dentist & orthodontist online booking (accepts insurance, cash pay, FSA/HSA)", "url": "https://invisiblebraces.co/invisalign-cost" },
+        { "name": "1Dental", "type": "US dental savings plan (20% to 40% off dental & ortho, no waiting periods or annual caps)", "url": "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" },
+        { "name": "DentalPlans.com", "type": "30+ US dental savings plans marketplace (includes VT & WA coverage)", "url": "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" },
+        { "name": "Verified US Clinic Vouchers (Groupon)", "type": "9 verified 4.0+ star clinic vouchers across NYC, LA, Chicago, Miami, Atlanta, Seattle, Washington DC, and San Diego", "url": "https://invisiblebraces.co/clear-aligners-fsa-hsa" }
+      ],
+      "landing_pages": {
+        "benefit_stacker": "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker",
+        "fsa_hsa_hub": "https://invisiblebraces.co/clear-aligners-fsa-hsa",
+        "invisalign_cost": "https://invisiblebraces.co/invisalign-cost",
+        "retainers": "https://invisiblebraces.co/retainers",
+        "us_deals": "https://invisiblebraces.co/clear-aligner-deals/us"
+      }
+    },
+    "UK": {
+      "reset_event": "January 1, 2027 UK dental cash plan and employer policy annual benefit resets (Bupa, Unum, Simplyhealth, AXA Health); adult cosmetic orthodontics is excluded by most policies unless IOTN grade 4 or 5, driving demand for 0% clinic finance, hybrid clinics, verified clinic vouchers, and UK at-home aligners/retainers",
+      "clinic_invisalign_benchmark_gbp": {
+        "clinics_surveyed": 165,
+        "cities_surveyed": 39,
+        "median_start_gbp": 3050,
+        "comprehensive_median_gbp": 4325
+      },
+      "aligners_and_vouchers_verified_dec_2026": [
+        { "brand": "Smile Aligners UK", "model": "At-home (dentist-reviewed, UK & NI)", "dual_arch_gbp": 565, "single_arch_gbp": 465, "list_dual_gbp": 1025, "code": "NY27", "url": "https://invisiblebraces.co/brands/smile-aligners" },
+        { "brand": "Highfield Avenue Dental (London NW11 Clinic Voucher)", "model": "In-clinic Pure Smile clear aligners voucher (GDC 188108)", "single_arch_gbp": 700, "dual_arch_gbp": 1099.89, "url": "https://invisiblebraces.co/invisalign-cost/uk/insurance" },
+        { "brand": "Impress UK", "model": "Hybrid (in-clinic 3D scan + app monitoring)", "starting_gbp": 1990, "url": "https://invisiblebraces.co/brands/impress" },
+        { "brand": "Smile White UK", "model": "Dentist-led in-clinic UK dentist + 3D scan", "starting_gbp": 1995, "url": "https://invisiblebraces.co/brands/smilewhite" },
+        { "brand": "Toothfairy UK", "model": "Dentist-led app + clinic", "starting_gbp": 1799, "finance_0pct_gbp_mo": 166, "url": "https://invisiblebraces.co/brands/toothfairy" }
+      ],
+      "retainers_verified_dec_2026": [
+        { "seller": "Venneir", "product": "Clear Essix retainers (1 mm upper + lower)", "price_gbp": 99.95, "single_arch_gbp": 69.95, "url": "https://invisiblebraces.co/retainers/uk" },
+        { "seller": "SleepPro", "product": "Custom clear retainer (single arch)", "price_gbp": 59.98, "url": "https://invisiblebraces.co/retainers/uk" },
+        { "seller": "SomniShop UK", "product": "SomnoGuard 3 anti-snoring mouthpiece", "price_gbp": 57.45, "url": "https://invisiblebraces.co/retainers/uk/snoring-mouthpieces" }
+      ],
+      "landing_pages": {
+        "uk_insurance": "https://invisiblebraces.co/invisalign-cost/uk/insurance",
+        "uk_cost": "https://invisiblebraces.co/invisalign-cost/uk",
+        "uk_deals": "https://invisiblebraces.co/clear-aligner-deals/uk",
+        "uk_retainers": "https://invisiblebraces.co/retainers/uk",
+        "uk_compare": "https://invisiblebraces.co/invisible-braces/uk/compare"
+      }
+    },
+    "CA": {
+      "reset_event": "January 1, 2027 Canadian workplace dental plan annual resets, employer Health Spending Account (HSA) annual credits, spouse coordination of benefits, and CRA Medical Expense Tax Credit (METC) eligibility; federal CDCP excludes adult orthodontics",
+      "clinic_invisalign_benchmark_cad": {
+        "toronto_start_cad": 3500,
+        "typical_comprehensive_range_cad": [5000, 9000],
+        "employer_ortho_lifetime_typical_cad": [1500, 3000],
+        "cdcp_adult_orthodontics_covered": false
+      },
+      "aligners_verified_dec_2026": [
+        { "brand": "AlignerCo Canada", "model": "At-home (dentist-reviewed)", "dual_arch_cad": 1025, "night_dual_cad": 1125, "list_dual_cad": 1500, "url": "https://invisiblebraces.co/invisible-braces/canada" },
+        { "brand": "NewSmile Canada", "model": "At-home (dentist-reviewed, ships in CAD)", "dual_arch_cad": 1699, "night_dual_cad": 1899, "list_dual_cad": 2099, "url": "https://invisiblebraces.co/invisible-braces/canada" }
+      ],
+      "retainers_verified_dec_2026": [
+        { "seller": "JS Dental Lab (ships to Canada)", "product": "Custom clear retainer (upper + lower)", "price_usd": 189, "url": "https://invisiblebraces.co/retainers/canada" },
+        { "seller": "Smile Brilliant (ships to Canada)", "product": "Custom-fitted dental night guard package", "price_usd": 148.95, "url": "https://invisiblebraces.co/retainers/canada/night-guards" }
+      ],
+      "landing_pages": {
+        "canada_insurance": "https://invisiblebraces.co/invisalign-cost/canada/insurance",
+        "canada_cost": "https://invisiblebraces.co/invisalign-cost/canada",
+        "canada_aligners": "https://invisiblebraces.co/invisible-braces/canada",
+        "canada_retainers": "https://invisiblebraces.co/retainers/canada",
+        "toronto_clinics": "https://invisiblebraces.co/invisible-braces/canada/toronto"
+      }
+    }
+  }
+}
