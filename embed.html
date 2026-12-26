@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Embeddable 2027 Clear Aligner &amp; FSA/HSA Cost Calculator Widget (EN / ES) | InvisibleBraces</title>
+  <meta name="description" content="Embed a free, auto-updating 2027 US clear-aligner and IRS FSA ($3,500) / HSA ($4,500) cost calculator iframe widget on any personal finance blog, HR benefits portal, or dental site in English or Spanish." />
+  <link rel="canonical" href="https://invisiblebraces.co/embed" />
+  <style>
+    :root { --bg:#FCFDFF; --card:#FFFFFF; --ink:#0F172A; --muted:#475569; --border:#E2E8F0; --primary:#2E90FA; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Manrope,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:28px 18px 64px; }
+    header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); }
+    .brand { font-weight:800; font-size:18px; color:var(--ink); text-decoration:none; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; margin-left:14px; }
+    nav a:hover { color:var(--primary); }
+    h1 { font-size:clamp(1.65rem,3.5vw,2.2rem); line-height:1.18; letter-spacing:-0.025em; margin:24px 0 12px; }
+    h2 { font-size:1.25rem; letter-spacing:-0.02em; margin:28px 0 10px; }
+    p.lede { font-size:1.02rem; color:var(--muted); max-width:72ch; margin:0 0 20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:16px; }
+    pre { background:#F8FAFC; border:1px solid var(--border); border-radius:10px; padding:14px; overflow-x:auto; font-size:12.5px; line-height:1.5; }
+    .btn { display:inline-block; background:var(--primary); color:#fff; border:0; cursor:pointer; text-decoration:none; font-weight:700; font-size:14px; padding:10px 16px; border-radius:10px; }
+    .btn-outline { display:inline-block; border:1px solid var(--border); background:#fff; color:var(--ink); text-decoration:none; font-weight:600; font-size:14px; padding:10px 15px; border-radius:10px; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="https://invisiblebraces.co/embed">InvisibleBraces Embed Kit</a>
+    <nav>
+      <a href="./index.html">Dataset Home</a>
+      <a href="./calculator.html">Standalone Calculator</a>
+      <a href="./es/index.html">Español</a>
+      <a href="https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker">Full 2027 Stacker</a>
+    </nav>
+  </header>
+
+  <h1>Embed the Free 2027 Clear Aligner &amp; FSA/HSA Cost Calculator (English &amp; Spanish)</h1>
+  <p class="lede">
+    Add a zero-maintenance, live-updating 2027 orthodontic cost and IRS FSA/HSA ($3,500 Health FSA, $4,500 self / $9,000 family HSA) calculator to any personal finance article, HR benefits portal, or dental practice page. Supports all 50 US states, English and Spanish (?lang=es), and auto-updates brand prices with no API key required.
+  </p>
+
+  <div class="card">
+    <h2 style="margin-top:0;">1. English (US) Embed Snippet</h2>
+    <pre id="code-en">&lt;iframe src="https://invisiblebraces.co/embed/2027-aligner-calculator" title="2027 Clear Aligner &amp; FSA/HSA Cost Calculator (InvisibleBraces)" width="100%" height="680" style="max-width:680px;border:0;border-radius:12px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:12px;margin-top:6px;"&gt;2027 aligner &amp;amp; FSA/HSA data by &lt;a href="https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" rel="noopener"&gt;InvisibleBraces&lt;/a&gt;.&lt;/p&gt;</pre>
+    <button class="btn" onclick="copyText('code-en', this)">Copy English HTML</button>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">2. Spanish (US / Español) Embed Snippet</h2>
+    <pre id="code-es">&lt;iframe src="https://invisiblebraces.co/embed/2027-aligner-calculator?lang=es" title="Calculadora 2027 de frenos invisibles y FSA/HSA (InvisibleBraces)" width="100%" height="680" style="max-width:680px;border:0;border-radius:12px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:12px;margin-top:6px;"&gt;Datos y precios 2027 por &lt;a href="https://invisiblebraces.co/es/estados-unidos/fsa-hsa-2027" rel="noopener"&gt;InvisibleBraces (Calculadora FSA/HSA 2027)&lt;/a&gt;.&lt;/p&gt;</pre>
+    <button class="btn" onclick="copyText('code-es', this)">Copy Spanish HTML</button>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">Optional Query Parameters</h2>
+    <ul>
+      <li><code>?lang=es</code>: launch in Spanish (readers can also switch EN/ES inside the widget).</li>
+      <li><code>?state=california</code> (or any of the 50 US state slugs): pre-select that state's CareCredit orthodontic average.</li>
+      <li><code>?case=mild|moderate|complex</code>: pre-select case complexity.</li>
+      <li><code>?fsa=3500</code>: pre-fill a 2027 FSA or HSA balance ($0 to $9,000).</li>
+    </ul>
+    <p style="margin-bottom:0;">
+      <a class="btn-outline" href="https://invisiblebraces.co/embed">Open interactive configurator on invisiblebraces.co/embed</a>
+    </p>
+  </div>
+
+  <footer>
+    Open-data calculator widget provided free by InvisibleBraces (CC BY 4.0 data). Informational only, not dental or tax advice.
+  </footer>
+</div>
+<script>
+  function copyText(id, btn) {
+    var txt = document.getElementById(id).textContent;
+    navigator.clipboard.writeText(txt).then(function() {
+      var old = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(function(){ btn.textContent = old; }, 1600);
+    });
+  }
+</script>
+</body>
+</html>
