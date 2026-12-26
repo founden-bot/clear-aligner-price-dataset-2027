@@ -59,7 +59,7 @@
         "comprehensive_median_gbp": 4325
       },
       "aligners_and_vouchers_verified_dec_2026": [
-        { "brand": "Smile Aligners UK", "model": "At-home (dentist-reviewed, UK & NI)", "dual_arch_gbp": 565, "single_arch_gbp": 465, "list_dual_gbp": 1025, "code": "NY27", "url": "https://invisiblebraces.co/brands/smile-aligners" },
+        { "brand": "Smile Aligners UK", "model": "At-home (dentist-reviewed, UK & NI)", "dual_arch_gbp": 565, "single_arch_gbp": 465, "list_dual_gbp": 1025, "code": "INVISIBLE30", "url": "https://invisiblebraces.co/brands/smile-aligners" },
         { "brand": "Highfield Avenue Dental (London NW11 Clinic Voucher)", "model": "In-clinic Pure Smile clear aligners voucher (GDC 188108)", "single_arch_gbp": 700, "dual_arch_gbp": 1099.89, "url": "https://invisiblebraces.co/invisalign-cost/uk/insurance" },
         { "brand": "Impress UK", "model": "Hybrid (in-clinic 3D scan + app monitoring)", "starting_gbp": 1990, "url": "https://invisiblebraces.co/brands/impress" },
         { "brand": "Smile White UK", "model": "Dentist-led in-clinic UK dentist + 3D scan", "starting_gbp": 1995, "url": "https://invisiblebraces.co/brands/smilewhite" },
