@@ -5,11 +5,11 @@ description: "Verified CAD, AUD, and USD clear aligner prices, clinic Invisalign
 
 # 2027 Canada, Australia & US Clear Aligner Price Benchmark
 
-Published by [InvisibleBraces](https://invisiblebraces.co) (CC BY 4.0 Open Pricing Dataset, updated December 21, 2026).
+Published by [InvisibleBraces](https://invisiblebraces.co) (CC BY 4.0 Open Pricing Dataset, updated December 26, 2026).
 
 ## 1. Updated US Clear Aligner Deals & Reader Codes (Late December 2026 / Jan 1, 2027 $3,500 FSA Reset)
 
-IRS Rev. Proc. 2026-35 raises the 2027 US Health FSA election limit to **$3,500** (up from $3,300), available in full on Day 1 under the uniform coverage rule. Verified US direct options as of December 21, 2026:
+IRS Rev. Proc. 2026-35 raises the 2027 US Health FSA election limit to **$3,500** (up from $3,400), available in full on Day 1 under the uniform coverage rule. Verified US direct options as of December 26, 2026:
 
 | US Brand | Verified Checkout Price | Reader / Sale Code | HSA/FSA | Source & Full Terms |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ IRS Rev. Proc. 2026-35 raises the 2027 US Health FSA election limit to **$3,500*
 | Primesmile | $674 both arches / $550 one arch | `INVISIBLEBRACES25` ($25 off) | Shop Pay | [Primesmile US](https://invisiblebraces.co/brands/primesmile/discount-code) |
 | Aligner32 | $725 dual arch | Holiday Sale | Direct card | [Aligner32 US](https://invisiblebraces.co/brands/aligner32/cost) |
 | NewSmile | $895 Fast Track (list $1,795) | Holiday Sale | Direct card | [NewSmile US](https://invisiblebraces.co/brands/newsmile/cost) |
-| SmileSet | $1,186 (list $1,895) + $42 impression kit first | `GiftSmile` (15% off) | Direct MCC 8021 card | [SmileSet US](https://invisiblebraces.co/brands/smileset/cost) |
+| SmileSet | $1,256 (list $1,895) + $42 impression kit first | `SmileHoliday` (15% off) | Direct MCC 8021 card | [SmileSet US](https://invisiblebraces.co/brands/smileset/cost) |
 | Smiles Club | $1,599 all-inclusive (shop $1,949, list $2,199) | `1599INVIS` (auto-applied) | Eligible | [Smiles Club US](https://invisiblebraces.co/brands/smiles-club/discount-code) |
 
 Full US FSA/HSA deadline and 2027 reset guide: [invisiblebraces.co/clear-aligners-fsa-hsa](https://invisiblebraces.co/clear-aligners-fsa-hsa).
@@ -47,3 +47,10 @@ Full Australian hubs:
 - [Sydney Invisalign prices](https://invisiblebraces.co/invisible-braces/australia/sydney)
 - [Melbourne Invisalign prices](https://invisiblebraces.co/invisible-braces/australia/melbourne)
 - [Brisbane Invisalign prices](https://invisiblebraces.co/invisible-braces/australia/brisbane)
+
+
+## Updated Dec 26, 2026: Canada Jan 1 Dental Reset & CRA Medical Expense Tax Credit
+
+- **Canada Invisalign Insurance, CDCP & CRA METC Guide:** [invisiblebraces.co/invisalign-cost/canada/insurance](https://invisiblebraces.co/invisalign-cost/canada/insurance?utm_source=github&utm_medium=guide&utm_campaign=jan2027-ca-reset)
+- **Canada Retainers:** [invisiblebraces.co/retainers/canada](https://invisiblebraces.co/retainers/canada?utm_source=github&utm_medium=guide&utm_campaign=jan2027-ca-reset)
+- **Unified US/UK/Canada Jan 1 Reset Switch Guide:** [january-2027-us-uk-canada-dental-benefit-reset-switch-guide.md](january-2027-us-uk-canada-dental-benefit-reset-switch-guide.md)
