@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>2027 Clear Aligner, Retainer &amp; FSA/HSA Dental Cost Calculator | InvisibleBraces</title>
+<title>2027 Clear Aligner, Retainer, Whitening &amp; FSA/HSA Cost Calculator | InvisibleBraces</title>
 <style>
   :root {
     --bg: #ffffff;
@@ -116,7 +116,7 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>2027 Clear Aligner, Retainer &amp; FSA/HSA Cost Calculator</h1>
+  <h1>2027 Clear Aligner, Retainer, Whitening &amp; FSA/HSA Cost Calculator</h1>
   <p class="lead">Estimate your real net out-of-pocket price for clear aligners, replacement retainers, or in-office Invisalign after January 1, 2027 FSA/HSA limits (IRS Rev. Proc. 2026-35 &amp; 2026-24) and orthodontic insurance.</p>
 
   <div class="card">
@@ -136,6 +136,7 @@
           <option value="aligners" selected>At-home clear aligners</option>
           <option value="retainers">Replacement retainers / night guards</option>
           <option value="invisalign">In-office Invisalign (US state avg)</option>
+          <option value="whitening">Teeth whitening (trays &amp; kits, post-tax)</option>
         </select>
       </div>
       <div id="stateWrap">
@@ -184,44 +185,61 @@ const CATALOG = {
   US: {
     sym: "$",
     aligners: [
-      { name: "Primesmile (Dual Arch)", note: "Code INVISIBLEBRACES25 ($25 off) | FSA/HSA", price: 674, url: "https://invisiblebraces.co/brands/primesmile/discount-code" },
-      { name: "AlignerCo (SmileAdvantage)", note: "All-day remote aligners | FSA/HSA", price: 695, url: "https://invisiblebraces.co/brands/alignerco" },
-      { name: "Aligner32 (Dual Arch)", note: "At-home remote review | FSA/HSA", price: 725, url: "https://invisiblebraces.co/brands/aligner32" },
-      { name: "NewSmile (Fast Track)", note: "Includes impression kit & retainer | FSA/HSA", price: 895, url: "https://invisiblebraces.co/brands/newsmile" },
-      { name: "SmileSet (All-Day)", note: "Direct checkout FSA/HSA MCC 8021", price: 1395, url: "https://invisiblebraces.co/brands/smileset" },
-      { name: "Smiles Club (Dual Arch)", note: "Code 1599INVIS | Kit + final retainer", price: 1599, url: "https://invisiblebraces.co/brands/smiles-club/discount-code" }
+      { name: "Primesmile (Dual Arch)", note: "Code INVISIBLEBRACES25 ($25 off) | Shop Pay FSA/HSA", price: 674, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+      { name: "AlignerCo (SmileAdvantage)", note: "All-day remote aligners | Split FSA/HSA card", price: 695, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+      { name: "Aligner32 (Dual Arch)", note: "At-home remote review | FSA/HSA", price: 725, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+      { name: "NewSmile (Fast Track)", note: "Includes impression kit & retainer | FSA/HSA", price: 895, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+      { name: "SmileSet (All-Day)", note: "MCC 8021 direct FSA/HSA checkout (military $998)", price: 1395, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+      { name: "Smiles Club (Dual Arch)", note: "Code 1599INVIS | Kit + final retainer", price: 1599, url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" }
     ],
     retainers: [
-      { name: "SmileSet Impression Kit", note: "Small remaining FSA balance ($40 sale)", price: 40, url: "https://invisiblebraces.co/guides/clear-aligner-impression-kits-compared-2027" },
-      { name: "TeethNightGuard.com", note: "Custom clear retainers & guards | FSA/HSA", price: 110, url: "https://invisiblebraces.co/retainers" },
-      { name: "JS Dental Lab", note: "Custom bruxism night guard | FSA/HSA", price: 135, url: "https://invisiblebraces.co/guides/custom-night-guard-vs-boil-and-bite-bruxism" },
-      { name: "Sentinel Mouthguards", note: "Custom retainers & guards | FSA/HSA", price: 140, url: "https://invisiblebraces.co/guides/sentinel-mouthguards-vs-teethnightguard-retainers" },
-      { name: "SmileSet Return Retainers", note: "For former SmileDirectClub / Byte wearers", price: 159, url: "https://invisiblebraces.co/retainers/closed-brands" }
+      { name: "AlignerCo Retainers", note: "Custom Essix replacement | FSA/HSA eligible", price: 125, url: "https://invisiblebraces.co/retainers" },
+      { name: "NewSmile Retainers", note: "$129 to $149 ($99 members) | FSA/HSA eligible", price: 129, url: "https://invisiblebraces.co/retainers" },
+      { name: "JS Dental Lab", note: "Custom retainers & night guards | FSA/HSA", price: 189, url: "https://invisiblebraces.co/retainers" },
+      { name: "Sentinel Mouthguards", note: "Custom retainers & guards | FSA/HSA", price: 208, url: "https://invisiblebraces.co/retainers" },
+      { name: "Cheeky Retainers", note: "Custom lab retainers & guards | FSA/HSA", price: 238, url: "https://invisiblebraces.co/retainers" },
+      { name: "TeethNightGuard.com", note: "10% off + free shipping w/ INVISIBLEBRACES | FSA/HSA", price: 270, url: "https://invisiblebraces.co/retainers" }
+    ],
+    whitening: [
+      { name: "SNOW At-Home Whitening", note: "21 treatments ($29 for 7) | Cosmetic (not FSA/HSA)", price: 44, url: "https://invisiblebraces.co/retainers/whitening-trays" },
+      { name: "Auraglow LED Whitening Kit", note: "Free US shipping (booster $30) | Cosmetic", price: 60, url: "https://invisiblebraces.co/retainers/whitening-trays" },
+      { name: "TeethNightGuard.com Trays + Gel", note: "Custom trays + 4 syringes (10% off w/ INVISIBLEBRACES)", price: 110, url: "https://invisiblebraces.co/retainers/whitening-trays" },
+      { name: "Smile Brilliant Custom Trays", note: "Custom trays + 3 gel syringes | Home impression", price: 150, url: "https://invisiblebraces.co/retainers/whitening-trays" },
+      { name: "US Dentist Whitening Average", note: "Typical range $395 to $1,035 (in-chair or take-home)", price: 605, url: "https://invisiblebraces.co/retainers/whitening-trays" }
     ]
   },
   UK: {
     sym: "£",
     aligners: [
-      { name: "Smile Aligners UK", note: "UK at-home aligners (check live codes)", price: 495, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
-      { name: "Caspersmile (Single Arch)", note: "All-day UK clear aligners", price: 599, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
-      { name: "Caspersmile (Dual Arch)", note: "All-day UK dual arch", price: 675, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
-      { name: "SmileWhite (Moderate)", note: "Dentist-delivered UK clear aligners", price: 2795, url: "https://invisiblebraces.co/invisalign-cost/uk" }
+      { name: "Smile Aligners UK (Single Arch)", note: "Code INVISIBLE30 (£30 off, list £925)", price: 465, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+      { name: "Smile Aligners UK (Dual Arch)", note: "Code INVISIBLE30 (£30 off, list £1,025)", price: 565, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+      { name: "Impress UK (Clinic Hybrid)", note: "Orthodontist-scanned clinic aligners", price: 1890, url: "https://invisiblebraces.co/invisible-braces/uk" },
+      { name: "UK Clinic Invisalign Median", note: "170 UK clinics checked (entry from £950)", price: 2999, url: "https://invisiblebraces.co/invisalign-cost/uk" }
     ],
     retainers: [
-      { name: "UK Custom Online Retainers", note: "Compare UK retainer & night-guard labs", price: 99, url: "https://invisiblebraces.co/retainers/uk" },
-      { name: "Venneir UK Retainers", note: "Custom clear retainers shipped in UK", price: 119, url: "https://invisiblebraces.co/guides/venneir-vs-sleeppro-uk-retainers-night-guards" }
+      { name: "Venneir UK (Single Arch)", note: "Custom UK lab clear Essix retainer", price: 70, url: "https://invisiblebraces.co/retainers/uk" },
+      { name: "Venneir UK (Upper & Lower 1mm)", note: "1.5mm £119.95 | Impression kit or STL scan", price: 100, url: "https://invisiblebraces.co/retainers/uk" }
+    ],
+    whitening: [
+      { name: "SleepPro Custom Whitening Trays", note: "Both arches (£47.99 one arch; gel via dentist)", price: 92, url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+      { name: "UK Dentist Home Kit Median", note: "90 UK clinics checked (£217 to £500, trays + gel)", price: 390, url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+      { name: "UK Dentist In-Chair Median", note: "29 UK clinics checked (£250 to £840)", price: 629, url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+      { name: "Enlighten / Shade-Guarantee Kit", note: "27 UK clinics checked (£549 to £868)", price: 650, url: "https://invisiblebraces.co/retainers/uk/whitening-trays" }
     ]
   },
   CA: {
     sym: "C$",
     aligners: [
-      { name: "AlignerCo Canada (All-Day)", note: "SmileAdvantage Canada", price: 1500, url: "https://invisiblebraces.co/invisalign-cost/canada" },
-      { name: "AlignerCo Canada (Night)", note: "NightAdvantage Canada", price: 1600, url: "https://invisiblebraces.co/invisalign-cost/canada" },
-      { name: "NewSmile Canada (Day)", note: "Fast Track Canada", price: 2099, url: "https://invisiblebraces.co/invisalign-cost/canada" },
-      { name: "Toronto GTA Invisalign Voucher", note: "Verified flat-fee clinic option", price: 3499, url: "https://invisiblebraces.co/invisible-braces/canada/toronto" }
+      { name: "AlignerCo Canada (All-Day)", note: "Live sale from C$1,025 (reg C$1,500) + whitening kit", price: 1025, url: "https://invisiblebraces.co/clear-aligner-deals/canada" },
+      { name: "AlignerCo Canada (Night)", note: "Live sale C$1,125 (reg C$1,600)", price: 1125, url: "https://invisiblebraces.co/clear-aligner-deals/canada" },
+      { name: "NewSmile Canada (Fast Track)", note: "Live sale C$1,699 ($400 off reg C$2,099)", price: 1699, url: "https://invisiblebraces.co/clear-aligner-deals/canada" },
+      { name: "Toronto Clinic Invisalign Start", note: "CDCP excludes adult ortho; check employer plan/HSA", price: 3500, url: "https://invisiblebraces.co/invisible-braces/canada" }
     ],
     retainers: [
-      { name: "Canada Online Retainer Labs", note: "Compare labs shipping custom trays to Canada", price: 165, url: "https://invisiblebraces.co/retainers" }
+      { name: "Canada Online Retainer Labs", note: "Compare labs shipping custom trays to Canada", price: 165, url: "https://invisiblebraces.co/retainers/canada" }
+    ],
+    whitening: [
+      { name: "Custom Mail-Order Whitening Trays", note: "Compare cross-border trays & dentist kits", price: 155, url: "https://invisiblebraces.co/retainers/whitening-trays" }
     ]
   },
   AU: {
@@ -232,7 +250,10 @@ const CATALOG = {
       { name: "SmilePath NightOnly AU", note: "Nighttime dual arch", price: 1445, url: "https://invisiblebraces.co/invisible-braces/australia" }
     ],
     retainers: [
-      { name: "Australia Retainer & Night Guard Labs", note: "Compare labs shipping to Australia", price: 175, url: "https://invisiblebraces.co/retainers" }
+      { name: "Australia Retainer & Night Guard Labs", note: "Compare labs shipping to Australia", price: 175, url: "https://invisiblebraces.co/retainers/australia" }
+    ],
+    whitening: [
+      { name: "Compare Whitening Trays & Kits", note: "Dentist kits vs at-home trays", price: 180, url: "https://invisiblebraces.co/retainers/whitening-trays" }
     ]
   }
 };
@@ -254,9 +275,10 @@ function render() {
   document.getElementById("hsaWrap").style.display = isUS ? "block" : "none";
   document.getElementById("stateWrap").style.display = (isUS && cat === "invisalign") ? "block" : "none";
 
-  const fsa = isUS ? Math.max(0, Number(document.getElementById("fsa").value || 0)) : 0;
-  const hsa = isUS ? Math.max(0, Number(document.getElementById("hsa").value || 0)) : 0;
-  const ortho = Math.max(0, Number(document.getElementById("ortho").value || 0));
+  const isWhitening = cat === "whitening";
+  const fsa = (isUS && !isWhitening) ? Math.max(0, Number(document.getElementById("fsa").value || 0)) : 0;
+  const hsa = (isUS && !isWhitening) ? Math.max(0, Number(document.getElementById("hsa").value || 0)) : 0;
+  const ortho = !isWhitening ? Math.max(0, Number(document.getElementById("ortho").value || 0)) : 0;
   const totalBenefits = fsa + hsa + ortho;
   const sym = CATALOG[mkt].sym;
 
@@ -282,7 +304,7 @@ function render() {
     <div class="stat"><div class="k">Total Benefits Applied</div><div class="v">${sym}${totalBenefits.toLocaleString()}</div></div>
     <div class="stat"><div class="k">Lowest Published Option</div><div class="v">${sym}${lowest.toLocaleString()}</div></div>
     <div class="stat"><div class="k">Lowest Net Cash Needed</div><div class="v">${sym}${lowestNet.toLocaleString()}</div></div>
-    ${isUS ? `<div class="stat"><div class="k">Est. Pre-Tax Savings (25%)</div><div class="v">~${sym}${estTaxSaved.toLocaleString()}</div></div>` : ""}
+    ${isUS ? `<div class="stat"><div class="k">${isWhitening ? "IRS Pub. 502 FSA/HSA Status" : "Est. Pre-Tax Savings (25%)"}</div><div class="v">${isWhitening ? "Not Eligible" : "~" + sym + estTaxSaved.toLocaleString()}</div></div>` : ""}
   `;
 
   document.getElementById("rows").innerHTML = items.map(it => {
