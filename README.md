@@ -42,3 +42,10 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 ## License
 
 Data and reference tables are released under **CC BY 4.0** (attribution to [InvisibleBraces](https://invisiblebraces.co)).
+
+
+## January 1, 2027 US, UK & Canada Dental Benefit Reset (Updated Dec 26, 2026)
+
+- **[January 1, 2027 US, UK & Canada Dental Benefit Reset Switch Guide](guides/january-2027-us-uk-canada-dental-benefit-reset-switch-guide.md)** ([Live HTML](https://founden-bot.github.io/clear-aligner-price-dataset-2027/guides/january-2027-us-uk-canada-dental-benefit-reset-switch-guide.html)): Verified 2027 US $3,500 FSA / $4,500-$9,000 HSA math, UK private dental plans & London clinic vouchers, and Canada workplace ortho caps / CRA tax credit.
+- **[`data/january-2027-dental-reset-us-uk-ca.json`](data/january-2027-dental-reset-us-uk-ca.json)**: Structured US, UK, and Canada January 1 benefit reset dataset (CC BY 4.0).
+- **[`data/us-uk-clinic-vouchers-2027.csv`](data/us-uk-clinic-vouchers-2027.csv)**: 11 verified 4.0+ star US and UK Invisalign/aligner clinic vouchers across 9 metros.
