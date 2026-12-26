@@ -1,0 +1,19 @@
+mercado,categoria,proveedor,plan,precio_publicado,moneda,codigo_o_descuento,idioma_espanol,elegible_fsa_hsa,fuente_invisiblebraces
+US-ES,Alineadores desde casa,Primesmile,Plan completo ambas arcadas,674,USD,INVISIBLEBRACES25,Ingles,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,AlignerCo,Plan completo ambas arcadas,695,USD,Oferta directa,Pagina en espanol,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,Aligner32,Plan completo ambas arcadas,725,USD,Oferta directa,Ingles,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,NewSmile,Plan completo ambas arcadas,895,USD,Oferta directa,Ingles,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,2USmiles,Plan completo ambas arcadas,1195,USD,Oferta directa,Ingles,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,SmileSet,Plan completo ambas arcadas,1256,USD,SmileHoliday,Ingles,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Alineadores desde casa,Smiles Club,Plan todo incluido ambas arcadas,1599,USD,1599INVIS,Hablamos Espanol,Si,https://invisiblebraces.co/es/estados-unidos
+US-ES,Clinica promedio EE. UU.,CareCredit encuesta EE. UU.,Invisalign / alineadores en consultorio,5108,USD,Combinable con seguro + FSA/HSA 2027,Variable por clinica,Si,https://invisiblebraces.co/es/estados-unidos/precio-invisalign
+US-ES,Beneficio IRS 2027,IRS Rev. Proc. 2026-35,Health FSA tope anual 2027 (disponible 1 enero),3500,USD,Traspaso max $700,N/A,Si,https://invisiblebraces.co/es/estados-unidos/fsa-hsa-2027
+US-ES,Beneficio IRS 2027,IRS Rev. Proc. 2026-24,HSA individual / familiar 2027,4500,USD,Familiar $9000 + $1000 edad 55+,N/A,Si,https://invisiblebraces.co/es/estados-unidos/fsa-hsa-2027
+US-ES,Clinica frontera Mexico,X Dentistry (Tijuana),Invisalign Express,2500,USD,Tarifa publicada en USD,Si,Consultar plan,https://invisiblebraces.co/es/estados-unidos/sin-seguro
+US-ES,Clinica frontera Mexico,X Dentistry (Tijuana),Invisalign Comprehensive,4500,USD,Tarifa publicada en USD,Si,Consultar plan,https://invisiblebraces.co/es/estados-unidos/sin-seguro
+US-ES,Clinica frontera Mexico,Dental del Rio (Los Algodones),Invisalign completo,3990,USD,Desde $3990 USD,Si,Consultar plan,https://invisiblebraces.co/es/estados-unidos/sin-seguro
+ES,Clinicas Espana (23 clinicas / 8 ciudades),Clinicas Invisalign Espana,Caso leve (Invisalign Lite mediana),2500,EUR,Desde 1945 EUR,Si,N/A,https://invisiblebraces.co/es/precio-invisalign
+ES,Clinicas Espana (23 clinicas / 8 ciudades),Clinicas Invisalign Espana,Caso complejo (Comprehensive mediana),3500,EUR,Desde 2990 EUR,Si,N/A,https://invisiblebraces.co/es/precio-invisalign
+ES,Clinicas Impress Espana (32 ciudades),Impress,Impress Super Light (caso leve),1920,EUR,100 EUR descuento caso leve,Si,N/A,https://invisiblebraces.co/es/impress
+ES,Clinicas Impress Espana (32 ciudades),Impress,Impress (caso moderado),3290,EUR,Hasta 350 EUR dto hasta 14 feb 2027,Si,N/A,https://invisiblebraces.co/es/impress
+ES,Clinicas Impress Espana (32 ciudades),Impress,Impress Plus (caso complejo),4190,EUR,Hasta 350 EUR dto hasta 14 feb 2027,Si,N/A,https://invisiblebraces.co/es/impress
