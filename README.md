@@ -37,6 +37,7 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 - **Public Zero-Auth MCP Server (Official MCP Registry `co.invisiblebraces/aligner-prices` v1.1.0, 10 tools):** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
 - **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.invisiblebraces/aligner-prices
 - **OpenAPI 3.1 Spec & AGENTS.md:** https://invisiblebraces.co/openapi.json | https://invisiblebraces.co/AGENTS.md
+- **Postman API Network Public Workspace:** https://www.postman.com/invisiblebraces-2892655/invisiblebraces-public-pricing-mcp-api/overview
 
 ## License
 
