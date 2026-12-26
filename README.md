@@ -2,6 +2,12 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+## Edición en Español (Estados Unidos y España, 2027)
+
+- **[Calculadora y Guía FSA/HSA 2027 en Español (Estados Unidos)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/es/)**: Límites IRS 2027 (Health FSA $3,500 desde el 1 de enero; HSA $4,500 individual / $9,000 familiar), marcas desde casa elegibles ($674 a $1,599, incluidas AlignerCo con página en español y Smiles Club con atención en español), planes de descuento dental sin espera y clínicas en la frontera de México (Tijuana y Los Algodones). Versión completa por estado en [invisiblebraces.co/es/estados-unidos/fsa-hsa-2027](https://invisiblebraces.co/es/estados-unidos/fsa-hsa-2027) y [invisiblebraces.co/es/estados-unidos/sin-seguro](https://invisiblebraces.co/es/estados-unidos/sin-seguro).
+- **[Ortodoncia Invisible en España (2027): 23 Clínicas vs Impress](https://founden-bot.github.io/clear-aligner-price-dataset-2027/es/espana-ortodoncia-invisible-2027.html)**: Tarifas reales en 8 ciudades de España (1.390 € a 5.500 €) frente a Impress (1.920 €, 3.290 € y 4.190 €, con hasta 350 € de descuento hasta el 14 de febrero de 2027). Comparativa completa en [invisiblebraces.co/es/impress](https://invisiblebraces.co/es/impress) y [invisiblebraces.co/es](https://invisiblebraces.co/es).
+- **[Dataset CSV en Español (CC BY 4.0)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/data/es-us-spain-aligner-prices-2027.csv)**: Precios verificados al 26 de diciembre de 2026 para EE. UU. (en español), frontera de México y España.
+
 ## Interactive 2027 Aligner, Retainer & FSA/HSA Cost Calculator
 
 - **[Live Interactive 2027 Calculator (GitHub Pages)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/calculator.html)**: Estimate real net out-of-pocket costs across US, UK, Canada, and Australia after January 1, 2027 IRS Health FSA ($3,500, Day-1 uniform coverage), HSA ($4,500 self / $9,000 family), and dental orthodontic benefits.
