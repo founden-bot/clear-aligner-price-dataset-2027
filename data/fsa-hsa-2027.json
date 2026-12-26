@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-25",
   "fsa_year_end_2026": "2026-12-31",
   "fsa_reset_date_2027": "2027-01-01",
   "irs_limits_2026": {
@@ -22,7 +22,12 @@
   },
   "irs_reference": "IRS Publication 502 (Medical and Dental Expenses) & IRS Publication 969",
   "canonical_guides": {
+    "benefit_stacker_2027": "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker",
     "fsa_hsa_hub": "https://invisiblebraces.co/clear-aligners-fsa-hsa",
+    "invisalign_monthly_2027": "https://invisiblebraces.co/invisalign-cost/monthly",
+    "invisalign_alternatives_2027": "https://invisiblebraces.co/invisalign-alternatives",
+    "nighttime_aligners_us": "https://invisiblebraces.co/nighttime-aligners",
+    "mild_crowding_by_country": "https://invisiblebraces.co/indications/crowding",
     "best_fsa_aligners_2027": "https://invisiblebraces.co/guides/best-fsa-hsa-clear-aligners-2027",
     "split_year_fsa_dec31_jan1": "https://invisiblebraces.co/guides/fsa-split-year-orthodontics-dec-31-jan-1",
     "invisalign_without_insurance_2027": "https://invisiblebraces.co/guides/invisalign-cost-without-insurance-2027",
@@ -49,7 +54,7 @@
     {
       "brand_key": "alignerco",
       "name": "AlignerCo",
-      "published_price_usd": 725,
+      "published_price_usd": 695,
       "list_price_usd": 1095,
       "fsa_hsa_accepted": true,
       "guide_url": "https://invisiblebraces.co/brands/alignerco"
@@ -65,11 +70,20 @@
     {
       "brand_key": "primesmile",
       "name": "Primesmile",
-      "published_price_usd": 699,
+      "published_price_usd": 674,
       "list_price_usd": 1349,
-      "reader_code": "INVISIBLEBRACES25 ($25 off first order)",
+      "reader_code": "INVISIBLEBRACES25 ($25 off first order; $674 dual arch / $550 single arch)",
       "fsa_hsa_accepted": true,
       "guide_url": "https://invisiblebraces.co/brands/primesmile/discount-code"
+    },
+    {
+      "brand_key": "smiles-club",
+      "name": "Smiles Club",
+      "published_price_usd": 1599,
+      "list_price_usd": 2199,
+      "reader_code": "1599INVIS ($1,599 dual arch with kit and final retainer)",
+      "fsa_hsa_accepted": true,
+      "guide_url": "https://invisiblebraces.co/brands/smiles-club/discount-code"
     },
     {
       "brand_key": "smileie",
@@ -93,10 +107,10 @@
       "guide_url": "https://invisiblebraces.co/guides/invisalign-cost-without-insurance-2027"
     },
     {
-      "name": "Sesame Care",
-      "category": "cash-price-dental-consult",
-      "typical_savings": "Upfront cash-price telehealth and in-person US dental exams without insurance (FSA/HSA eligible)",
-      "guide_url": "https://invisiblebraces.co/guides/online-dental-consultation-before-aligners-2027"
+      "name": "Zocdoc",
+      "category": "in-person-orthodontist-booking",
+      "typical_savings": "Online booking for local US dentists and orthodontists accepting cash pay, insurance, and FSA/HSA",
+      "guide_url": "https://invisiblebraces.co/invisalign-cost"
     }
   ],
   "smaller_balance_options_us": [
