@@ -1,0 +1,222 @@
+brand_key,market,plan,price_text,price_one_time,price_usd_month,active_sale,sale_price,sale_code,verified_on,source_url
+alignerco,US,SmileAdvantage (all-day),from $61/mo,$695,61,End of Year Sale,$695,,2026-12-20,https://alignerco.com/pages/pricing
+alignerco,US,NightAdvantage (night-only),from $77/mo,$895,77,End of Year Sale,$895,,2026-12-20,https://alignerco.com/pages/pricing
+alignerco,CA,"SmileAdvantage (Canada, all-day)","$1,500 CAD","$1,500 CAD",,Holiday Sale,"$1,025 CAD",,2026-12-22,https://alignerco.ca/products/smileadvantage
+alignerco,CA,"NightAdvantage (Canada, night-only)","$1,600 CAD","$1,600 CAD",,Holiday Sale,"$1,125 CAD",,2026-12-22,https://alignerco.ca/products/nightadvantage
+newsmile,US,NewSmile Day (Fast Track),$895,$895,,Holiday Sale,$895,,2026-12-20,https://www.newsmilelife.com/pages/clear-aligners
+newsmile,US,NewSmile Night,$995,$995,,Holiday Sale,$995,,2026-12-16,https://www.newsmilelife.com/pages/night-aligners
+newsmile,CA,"NewSmile Fast Track (Canada, day aligners)","$2,099 CAD","$2,099 CAD",,Holiday Sale,"$1,699 CAD",,2026-12-22,https://www.newsmilelife.ca/pages/pricing
+newsmile,CA,"NewSmile Night (Canada, night aligners)","$2,299 CAD","$2,299 CAD",,Holiday Sale,"$1,899 CAD",,2026-12-25,https://www.newsmilelife.ca/pages/night-aligners
+smileie,US,Smileie Day-Time (single arch),from $50/mo,$529,50,Christmas Sale Biggest Smile Deal,$529,,2026-12-16,https://smileie.com/pages/pricing
+smileie,US,Smileie Day-Time (dual arch),from $63/mo,$679,63,Christmas Sale Biggest Smile Deal,$679,,2026-12-16,https://smileie.com/pages/pricing
+smileie,US,Smileie Night-Time (single arch),$629,$629,,Holiday Sale Biggest Smile Deal,$629,,2026-12-22,https://smileie.com/pages/pricing
+smileie,US,Smileie Night-Time (dual arch),$829,$829,,Holiday Sale Biggest Smile Deal,$829,,2026-12-22,https://smileie.com/pages/pricing
+aligner32,US,Aligner32 All-Day (dual arch),from $31/mo,$725,31,Holiday Sale,$725,,2026-12-20,https://aligner32.com/pages/pricing
+2usmiles,US,2USmiles Daytime (Quick Effective),from $104/mo,"$1,195",104,One-Time Payment Discount,"$1,195",,2026-12-25,https://www.2usmiles.com/pricing
+2usmiles,US,2USmiles Nighttime (Night Comfort),"$1,345","$1,345",118,One-Time Payment Discount,"$1,345",,2026-12-25,https://www.2usmiles.com/pricing
+smilepath,AU,SmilePath Aligners,"from AU$1,245","AU$1,245",46,Boxing Day Sale,"AU$1,200",,2026-12-25,https://smilepath.com.au/pages/pricing
+smilepath,AU,SmilePath Aligners (single arch),"AU$1,295","AU$1,295",,Boxing Day Sale,"AU$1,020",,2026-12-25,https://smilepath.com.au/pages/pricing
+smilepath,AU,SmilePath NightOnly (dual arch),"AU$1,445","AU$1,445",,Boxing Day Sale,"AU$1,400",,2026-12-25,https://smilepath.com.au/products/nightadvantage
+caspersmile,UK,"Caspersmile Aligners (all-day, single arch)",from GBP 599,GBP 599,42,Holiday Sale,GBP 599,,2026-12-20,https://caspersmile.uk/pages/pricing
+caspersmile,UK,"Caspersmile Aligners (all-day, dual arch)","GBP 675 (list GBP 1,175)",GBP 675,48,Holiday Sale,GBP 675,,2026-12-20,https://caspersmile.uk/pages/pricing
+caspersmile,UK,"Caspersmile Aligners (night-time, dual arch)","GBP 770 (list GBP 1,270)",GBP 770,54,,,,2026-12-25,https://caspersmile.uk/pages/pricing
+smilewhite,UK,SmileWhite (Moderate tier),"from GBP 2,795","GBP 2,795",118,,,,2026-12-22,https://www.smilewhite.co.uk/products/aligners
+smilewhite,UK,SmileWhite (Mild tier),"from GBP 1,995","GBP 1,995",70,,,,2026-12-22,https://www.smilewhite.co.uk/products/aligners
+straight-teeth-direct,UK,StraightBox,"from GBP 1,790","GBP 1,790",126,,,,2026-12-16,https://www.straightteethdirect.com/pricing/
+smile-perfect,UK,Smile Perfect UK Day-Time (single arch),from GBP 424,GBP 424,32,Christmas Sale,GBP 424,XMAS26,2026-12-20,https://smileperfect.uk/
+smile-perfect,UK,Smile Perfect UK Day-Time (dual arch),GBP 624 (list GBP 849),GBP 624,44,Christmas Sale,GBP 624,XMAS26,2026-12-20,https://smileperfect.uk/pages/pricing
+smile-perfect,UK,Smile Perfect UK Night-Time (dual arch),GBP 724 (list GBP 949),GBP 724,51,Christmas Sale,GBP 724,XMAS26,2026-12-25,https://smileperfect.uk/pages/pricing
+straight-teeth-direct,IE,StraightBox (customers outside the UK),"€2,099","€2,099",,,,,2026-12-22,https://www.straightteethdirect.com/pricing/
+smile-perfect,IE,"Smile Perfect Day-Time (single arch, Europe store)",€649,€649,,Christmas Sale,€424,XMAS26,2026-12-10,https://smileperfect.eu/
+smile-perfect,IE,"Smile Perfect Day-Time (dual arch, Europe store)",€849,€849,,Christmas Sale,€624,XMAS26,2026-12-10,https://smileperfect.eu/
+smile-perfect,IE,"Smile Perfect Night-Time (dual arch, Europe store)",€949,€949,,Christmas Sale,€724,XMAS26,2026-12-10,https://smileperfect.eu/
+invisalign,IE,Invisalign at Smiles Dental clinics (Ireland),"From €1,889","From €1,889 (clinic-set)",,,,,2026-12-22,https://www.smiles.ie/clinic/smiles-dental-dublin-15-blanchardstown/price-list/
+smilepath,NZ,SmilePath NZ All Day (single arch),"NZ$1,649","NZ$1,649",,Holiday Sale,"NZ$1,274",,2026-12-22,https://smilepath.nz/products/smileadvantage-single-arch
+smilepath,NZ,SmilePath NZ All Day (dual arch),"NZ$2,049","NZ$2,049",,Holiday Sale,"NZ$1,549",,2026-12-22,https://smilepath.nz/products/smileadvantage
+smilepath,NZ,SmilePath NZ NightOnly (dual arch),"NZ$2,249","NZ$2,249",,Holiday Sale,"NZ$1,749",,2026-12-22,https://smilepath.nz/products/nightadvantage
+invisalign,NZ,Invisalign at Lumino The Dentists (New Zealand),"From NZ$4,500","From NZ$4,500",,,,,2026-12-22,https://lumino.co.nz/treatments/cosmetic-dental-services/invisalign/
+invisalign,SG,"Invisalign (Singapore, provider-fitted)","From SGD 3,400","From SGD 3,400 (provider-set)",,,,,2026-12-22,https://www.invisalign.com.sg/cost-page
+invisalign,AE,Invisalign at Top Smile Dental Clinic (Dubai),"From AED 4,999","From AED 4,999 (clinic-set)",,,,,2026-12-16,https://topsmiledentalclinic.com/invisalign/
+smileie,UK,Smileie UK (single arch),"from GBP 1,599","GBP 1,599-2,199",113,Christmas Sale,,XMAS2026,2026-12-10,https://smileie.uk/pages/pricing
+smileie,UK,Smileie UK (dual arch),"from GBP 2,199","GBP 2,199",155,Christmas Sale,,XMAS2026,2026-12-10,https://smileie.uk/pages/pricing
+impress,UK,Impress UK (Super Light),"from GBP 1,990","GBP 1,990-3,990",140,New Year Deal,,,2026-12-23,https://smile2impress.com/uk/prices
+smileie,AU,Smileie Australia Day-Time (single arch),"AU$1,137","AU$1,137",,Christmas Sale,AU$937,XMAS2026,2026-12-25,https://smileie.au/pages/pricing
+smileie,AU,Smileie Australia Day-Time (dual arch),"AU$1,360","AU$1,360",50,Christmas Sale,"AU$1,160",XMAS2026,2026-12-25,https://smileie.au/pages/pricing
+smileie,AU,Smileie Australia Night-Time (single arch),"AU$1,285","AU$1,285",,Christmas Sale,"AU$1,085",XMAS2026,2026-12-25,https://smileie.au/pages/pricing
+smileie,AU,Smileie Australia Night-Time (dual arch),"AU$1,656","AU$1,656",,Christmas Sale,"AU$1,456",XMAS2026,2026-12-25,https://smileie.au/pages/pricing
+wondersmile,AU,Dr WonderSmile (Light tier),"from AU$2,500","AU$2,500-4,800",92,,,,2026-12-16,https://www.drwondersmile.au/pricing/
+invisalign,US,Invisalign (provider-fitted),"$1,800 to $8,000","$1,800 to $8,000 (provider-set)",,,,,2026-12-16,https://realdentalcosts.com/en/invisalign/
+clearcorrect,US,ClearCorrect (provider-fitted),"$1,500 to $8,000","$1,500 to $8,000 (provider-set)",,,,,2026-12-16,https://www.newmouth.com/orthodontics/treatment/clear-aligners/clearcorrect/
+spark,US,Spark (provider-fitted),"$3,500 to $8,000","$3,500 to $8,000 (provider-set)",,,,,2026-12-16,https://www.newmouth.com/spark/
+suresmile,US,SureSmile (provider-fitted),"$3,000 to $6,000","$3,000 to $6,000 (provider-set, average around $4,000)",,,,,2026-12-16,https://www.dentaly.org/us/adult-braces/suresmile-aligners/
+clarity-aligners,US,Clarity Aligners (provider-fitted),"$3,000 to $8,000","$3,000 to $8,000 (provider-set, avg ~$5,000)",,,,,2026-12-16,https://www.newmouth.com/orthodontics/treatment/clear-aligners/3m-clarity/
+impress,US,Impress,"$3,499 to $5,599","$3,499 to $5,599 in the US (fixed tiers); EUR 3,990 to EUR 4,990 in Germany",,,,,2026-12-12,https://smile2impress.com/us/prices
+makeo-toothsi,IN,makeO toothsi Classic,"₹52,999","₹52,999",,,,,2026-12-22,https://makeo.app/toothsi/pricing
+makeo-toothsi,IN,makeO toothsi Ace,"₹74,999","₹74,999",,,,,2026-12-22,https://makeo.app/toothsi/pricing
+makeo-toothsi,IN,makeO toothsi Luxe,"₹99,999","₹99,999",,,,,2026-12-22,https://makeo.app/toothsi/pricing
+angel-aligner,US,Angel Aligner (provider-fitted),"$2,500 to $6,500 (provider-set)","$2,500 to $6,500 (provider-set; mild about $3,000 to $4,500, moderate $4,500 to $5,500, comprehensive $5,500 to $6,500)",,,,,2026-12-16,https://www.segoviaorthodonticslakewoodranch.com/15-angel-aligners-cost-facts-to-know-before-2026/
+zenyum,SG,ZenyumClear,"S$2,790","S$2,790",,,,,2026-12-22,https://aligner.zenyum.sg/pricing-financial-options
+zenyum,SG,ZenyumClear Plus,"S$4,490","S$4,490",,,,,2026-12-22,https://aligner.zenyum.sg/pricing-financial-options
+zenyum,SG,ZenyumClear Extra,"S$4,990","S$4,990",,,,,2026-12-22,https://aligner.zenyum.sg/pricing-financial-options
+zenyum,SG,ZenyumClear Ultra,"S$6,650","S$6,650",,,,,2026-12-22,https://aligner.zenyum.sg/pricing-financial-options
+orthofx,US,OrthoFX (provider-fitted),"$2,000 to $5,500","$2,000 to $5,500 (provider-set)",,,,,2026-12-16,https://www.segoviaorthodonticslakewoodranch.com/what-is-orthofx-cost-and-is-it-worth-your-money/
+ulab,US,uSmile (provider-fitted),Provider-set (not published),Provider-set; uLab publishes no patient price,,,,,2026-12-16,https://www.ulabsystems.com/ulab-announces-innovative-industry-first-pricing-structure-optimizing-orthodontic-costs-and-flexibility/
+motto,US,Motto Clear Aligners (flat price),"$2,999","$2,999",81,,,,2026-12-22,https://www.aspendental.com/mottoaligners/pricing/
+clearpath,PK,"ClearPath Aligners (full-arch treatment, fee set by treating dentist)","PKR 130,000-450,000 (about PKR 180,000-350,000 in Lahore)","PKR 130,000-450,000",,,,,2026-12-16,https://teethandgums.co/blogs/clear-path-aligners-price-and-benefits/
+orthocaps,EU,Orthocaps TwinAligner (full treatment),"About EUR 1,500 to EUR 8,000 total (provider-set)","EUR 1,500 to EUR 8,000",,,,,2026-12-16,https://orthocaps.com/faq/
+k-clear,US,"K Clear (provider-fitted, white-label)",Provider-set (not published),Provider-set; K Line does not publish patient pricing,,,,,2026-12-16,https://www.klinealigner.com/orthodontists
+f22-aligner,US,F22 Aligner (provider-fitted),Provider-set (no published consumer price),"Provider-set; F22 publishes no patient price. One F22 reseller lists IDR 36,000,000 (was IDR 45,000,000), about USD 2,000 at September 2026 exchange rates.",,,,,2026-12-16,https://ultradentsolutions.com/aligner/f22/
+eon-aligner,US,"Eon Aligner (provider-fitted, tiered case packages)","$930 to $4,300","$930 to $4,300 (provider-set)",,,,,2026-12-16,https://eonaligner.com/blog/how-much-aligners-cost
+basma,SA,Basma Invisible Aligners (Saudi Arabia),"From SAR 6,863 one-time","SAR 6,863 to SAR 13,406 by case tier",,,,,2026-12-14,https://smile.basma.com/en/how-much-are-invisible-braces
+basma,UK,Basma Invisible Aligners (United Kingdom),"From GBP 1,354 one-time, or GBP 307/mo x 5","GBP 1,354 to GBP 2,646 by case tier",,,,,2026-12-14,https://smile.basma.com/en/how-much-are-invisible-braces
+basma,AE,Basma Invisible Aligners (UAE),"from AED 7,568","AED 7,568 to AED 14,783 by case tier",,,,,2026-12-14,https://smile.basma.com/en/how-much-are-invisible-braces
+moons,MX,Moons Plan Lite (Mexico),"From MXN $27,990","From MXN $27,990 (final price depends on diagnosis and the clinic chosen)",,,,,2026-12-22,https://mymoons.mx/alineadores-invisibles-precio
+moons,MX,Moons Plan Full (Mexico),"From MXN $32,000","From MXN $32,000 (final price depends on diagnosis and the clinic chosen)",,,,,2026-12-22,https://mymoons.mx/alineadores-invisibles-precio
+smartee,SG,"Smartee GE (provider-fitted, Singapore)","SGD 2,800 to SGD 6,800","SGD 2,800 to SGD 6,800 (Singapore, provider-set by case tier)",,,,,2026-12-16,https://kohedental.com/how-much-do-smartee-aligners-cost-in-singapore/
+smartee,SG,"Smartee alpha and GS (provider-fitted, Singapore)","SGD 6,000 to SGD 9,800","SGD 6,000 to SGD 9,800 (Singapore, provider-set; unlimited-stage plans)",,,,,2026-12-16,https://kohedental.com/how-much-do-smartee-aligners-cost-in-singapore/
+sousmile,BR,SouSmile (Light / Smart / Plus plans),Quoted after assessment (not published),"Not published: SouSmile quotes the price after a pre-assessment, by email or WhatsApp",,,,,2026-12-16,https://www.sousmile.com/preco/
+smileset,US,SmileSet clear aligner treatment (all-day or nighttime),"$1,395 (list $1,895); financing from about $87/mo","$1,395 promotional (list $1,895) for the complete aligner treatment",87,Extra 34% off aligners,"$1,256",SmileHoliday,2026-12-10,https://smileset.com/products/aligner-treatment
+smile-perfect,US,Day-Time Aligners (Dual Arch),$599 (was $849),$599 one-time,54.06,Christmas Sale,$599,,2026-12-10,https://smileperfect.us/pages/pricing
+smile-perfect,US,Day-Time Aligners (Single Arch),$549 (was $699),$549 one-time,49.55,,,,2026-12-16,https://smileperfect.us/pages/pricing
+smile-perfect,US,Night-Time Aligners (Dual Arch),$649 (was $999),$649 one-time,58.58,,,,2026-12-16,https://smileperfect.us/pages/pricing
+smiles-club,US,Smiles Club at-home clear aligner plan,As low as $70/mo (Affirm),"$1,949 one-time (reduced from $2,199)",70,,,,2026-12-16,https://smiles.club/buy
+primesmile,US,All-Day Aligners (Dual Arch),"$699 (was $1,349)",$699 one-time,,Christmas Sale,$699,,2026-12-20,https://primesmile.us/products/all-day-dual-arch-aligners
+primesmile,US,All-Day Aligners (Single Arch),"$575 (was $1,095)",$575 one-time,,Christmas Sale,$575,,2026-12-22,https://primesmile.us/products/all-day-single-arch-aligners
+primesmile,US,Night Long Aligners (Dual Arch),"$849 (was $1,549)",$849 one-time,,Christmas Sale,$849,,2026-12-22,https://primesmile.us/products/nightlong-dual-arch-aligners
+primesmile,US,Night Long Aligners (Single Arch),"$675 (was $1,195)",$675 one-time,,Christmas Sale,$675,,2026-12-22,https://primesmile.us/products/nightlong-single-arch-aligners
+glimmer-aligners,CA,"Glimmer Aligners (full treatment, upper and lower)","$1,299 CAD","$1,299 CAD (sale; regular $1,599 CAD)",,Sale,"$1,299 CAD",,2026-12-22,https://glimmeraligners.ca/product/clear-aligners-23172/
+glimmer-aligners,AU,"Glimmer EZ (Australia, upper and lower)","AU$1,450","AU$1,450",,,,,2026-12-16,https://glimmeraligners.com.au/product/glimmer-ez/
+glimmer-aligners,AU,"Glimmer-X (Australia, upper and lower)","AU$1,850","AU$1,850",,,,,2026-12-16,https://glimmeraligners.com.au/product/glimmer-x/
+orthoclear,NL,Orthoclear GO (one jaw),EUR 248.75/mo x4,EUR 995 one-off (one jaw),,,,,2026-12-22,https://www.ortho-clear.com/pages/pricing
+orthoclear,NL,Orthoclear GO (both jaws),"EUR 1,195 one-off","EUR 1,195 one-off",,,,,2026-12-22,https://www.ortho-clear.com/pages/pricing
+orthoclear,NL,Orthoclear Flex,EUR 498.75/mo x4,"EUR 1,995 one-off",,,,,2026-12-22,https://www.ortho-clear.com/pages/pricing
+orthoclear,NL,Orthoclear Plus,EUR 548.75/mo x4,"EUR 2,195 one-off",,,,,2026-12-22,https://www.ortho-clear.com/pages/pricing
+orthoclear,NL,Orthoclear Pro,EUR 623.75/mo x4,"EUR 2,495 one-off",,,,,2026-12-22,https://www.ortho-clear.com/pages/pricing
+aligneurs-francais,FR,Aligneurs Français (complete treatment),"From €2,500","From €2,500 for a 6-month two-arch treatment (€3,000 for 9 months, €4,000 for 12 months); on average €2,000 to €5,000 depending on complexity",,,,,2026-12-16,https://www.aligneursfrancais.com/prix-aligneurs-francais/
+toothfairy,UK,Toothfairy Core Plan (both arches),"£1,999 + £99 to start","£1,999 one-time plus a £99 start fee, covering both upper and lower arches with free teeth whitening",,Autumn Discount,,,2026-12-10,https://www.toothfairyapp.co.uk/teeth-straightening
+toothfairy,UK,Toothfairy Easy Plan (single arch),"£1,799 + £99 to start","£1,799 one-time plus a £99 start fee, single arch, up to 7 aligners",,,,,2026-12-16,https://www.toothfairyapp.co.uk/teeth-straightening
+toothfairy,UK,Toothfairy Core Plan finance (0% APR),£166/month for 12 months (0% APR),"£1,999 total financed over 12 months at 0% APR (Core Plan)",,,,,2026-12-16,https://www.toothfairyapp.co.uk/teeth-straightening
+alineadent,ES,Alineadent clear aligners (full in-clinic treatment),"3,500-4,000 euros (clinic-set)","3,500-4,000 euros",,,,,2026-12-16,https://www.dentaly.org/es/ortodoncia/invisible/alineadent/
+i-liner,IT,i-liner,Provider-set,Provider-set: the treating dentist quotes the total fee; i-liner publishes no patient price,,,,,2026-12-16,https://eccellenze-dentali.com/allineatori-trasparenti/
+smilelign,UK,Smilelign (simpler cases),"From about £1,000","From about £1,000 for simpler cases; the patient fee is set by the treating dentist",,,,,2026-12-16,https://www.s4sdental.com/pages/what-is-smilelign
+smilelign,UK,Smilelign at NW1 Dental Care (London),"From £1,800","From £1,800 at NW1 Dental Care, a London practice",,,,,2026-12-16,https://www.nw1dentalcare.co.uk/smilelign/
+letsmile,DE,LetSmile clear aligners,"From EUR 1,390 (Light); from EUR 46/mo over 36 months","EUR 1,390 single payment for the Light tier (2-4 month cases); EUR 1,890 for Medium (4-8 months) and EUR 2,390 for Complex (9-12 months). Monthly plans: EUR 46/mo x 36 (Light) or EUR 63/mo x 36 (Medium).",,,,,2026-12-22,https://let-smile.com/pricing/
+modern-clear,DE,Modern Clear aligners (via partner practice),Provider-set,"Provider-set: each partner practice prices the case individually after examination and the brand publishes no patient price. One partner practice offers 0% financing over up to 24 months, minimum EUR 25/month.",,,,,2026-12-06,https://www.apollonia-praxisklinik.de/leistungen/detail/modern-clear-duesseldorf/
+candid,US,CandidPro clear aligners (through a CandidPro dentist),Provider-set (not published),Provider-set; payment options vary by practice,,,,,2026-12-16,https://www.candidpro.com/patients/products/candidpro-clear-aligners
+smilers,FR,Smilers (provider-fitted),Provider-set (not published),Provider-set; Smilers publishes no patient price,,,,,2026-12-16,https://www.smilers.com/en/cost-of-the-treatment/
+linea,AU,"Linea Tier 1 (light cases, 1 to 8 aligners)","AU$2,698","AU$2,698",,,,,2026-12-16,https://www.lineaofficial.com.au/aligners/pricing/
+linea,AU,"Linea Tier 2 (standard cases, 9 to 24 aligners)","AU$3,898","AU$3,898",,,,,2026-12-16,https://www.lineaofficial.com.au/aligners/pricing/
+linea,AU,"Linea Tier 3 (complex cases, 25+ aligners)","AU$4,998","AU$4,998",,,,,2026-12-16,https://www.lineaofficial.com.au/aligners/pricing/
+smartsmileco,AU,SmartSmileCo Simple (at home),"AU$1,999","AU$1,999",,,,,2026-12-12,https://smartsmileco.com.au/pricing/
+smartsmileco,AU,SmartSmileCo Moderate (at home),"AU$2,395","AU$2,395",,,,,2026-12-12,https://smartsmileco.com.au/pricing/
+smartsmileco,AU,SmartSmileCo Complex (in-clinic),"AU$4,950","AU$4,950",,,,,2026-12-12,https://smartsmileco.com.au/pricing/
+smile-academy,AU,Smile Academy (provider-fitted),Provider-set (not published),Provider-set; Smile Academy publishes no patient price,,,,,2026-12-16,https://smile-academy.com.au/about-us/
+nuvola,IT,Nuvola (provider-fitted),Provider-set (not published),Provider-set; Nuvola publishes no patient price,,,,,2026-12-06,https://www.nuvolaortodonzia.it/sei-un-paziente/
+orthosnap,US,OrthoSnap (provider-fitted),Provider-set (not published),Provider-set; OrthoSnap publishes no patient price,,,,,2026-12-16,https://help.orthosnap.com/en/articles/10354897-orthosnap-package-pricing
+oh-my-teeth,JP,Oh my teeth Basic (12 front teeth),"¥330,000","¥330,000 (tax included)",,,,,2026-12-22,https://www.oh-my-teeth.com/en/pricing
+oh-my-teeth,JP,Oh my teeth Pro (24 teeth),"¥660,000","¥660,000 (tax included)",,,,,2026-12-22,https://www.oh-my-teeth.com/en/pricing
+rata,ID,Rata Clear Aligners,"from Rp5,9jt (Rp5.9 million)","from Rp5,900,000",,,,,2026-12-16,https://www.rata.id/en
+illusion-aligners,IN,Illusion Aligners (provider-fitted),"₹50,000 to ₹2,00,000","₹50,000 to ₹2,00,000 (final fee set by the treating dentist)",,,,,2026-12-16,https://www.illusionaligners.com/faqs
+whistle,IN,Whistle Aligners (partner clinics),"₹60,000 to ₹2.5 lakh","₹60,000 to ₹2.5 lakh (final price set by the consulting doctor or partner clinic)",,,,,2026-12-16,https://whistle.in/aligners-cost
+dezy,IN,Dezy Aligner Simple,"₹32,999","₹32,999",,,,,2026-12-16,https://www.dezy.com/aligner-pricing
+dezy,IN,Dezy Aligner Moderate,"₹52,999","₹52,999",,,,,2026-12-16,https://www.dezy.com/aligner-pricing
+dezy,IN,Dezy Aligner Complex,"₹71,999","₹71,999",,,,,2026-12-16,https://www.dezy.com/aligner-pricing
+aalto,AU,Aalto Express,"AU$2,799","AU$2,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,AU,Aalto Mild,"AU$3,799","AU$3,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,AU,Aalto Moderate,"AU$4,799","AU$4,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,AU,Aalto Complex,"AU$5,799+","AU$5,799 and up",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,NZ,Aalto Express (New Zealand),"AU$2,799","AU$2,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,NZ,Aalto Mild (New Zealand),"AU$3,799","AU$3,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,NZ,Aalto Moderate (New Zealand),"AU$4,799","AU$4,799",,,,,2026-12-22,https://aalto.care/pages/pricing
+aalto,NZ,Aalto Complex (New Zealand),"AU$5,799+","AU$5,799 and up",,,,,2026-12-22,https://aalto.care/pages/pricing
+wizz,MX,Wizz Standard (Mexico),"MX$15,500","MX$15,500",,,,,2026-12-22,https://www.wizz.life/mx/precios
+wizz,MX,Wizz Plus (Mexico),"MX$17,500","MX$17,500",,,,,2026-12-22,https://www.wizz.life/mx/precios
+wizz,MX,Wizz Premium (Mexico),"MX$19,899","MX$19,899",,,,,2026-12-22,https://www.wizz.life/mx/precios
+zenyum,ID,Zenyum Invisible Braces (Indonesia),"from Rp 12,900,000","from Rp 12,900,000",,,,,2026-12-16,https://www.zenyum.com/id-id/invisible-braces
+zenyum,JP,ZenyumClear (Japan),"300,000円（税込）","300,000円（税込）",,,,,2026-12-22,https://zenyum.jp/pages/pricing
+zenyum,JP,ZenyumClear Plus (Japan),"545,000（税込）","545,000 yen（税込）",,,,,2026-12-22,https://zenyum.jp/pages/pricing
+zenyum,JP,ZenyumClear Plus+ (Japan),"630,000円（税込）","630,000円（税込）",,,,,2026-12-22,https://zenyum.jp/pages/pricing
+zenyum,VN,ZenyumClear (Vietnam),45.000.000 VNĐ,45.000.000 VNĐ,,,,,2026-12-22,https://www.zenyum.com/vn-vi/invisible-braces
+zenyum,VN,ZenyumClear Plus (Vietnam),66.000.000 VNĐ,66.000.000 VNĐ,,,,,2026-12-22,https://www.zenyum.com/vn-vi/invisible-braces
+zenyum,VN,ZenyumClear Extra (Vietnam),80.000.000 VNĐ,80.000.000 VNĐ,,,,,2026-12-22,https://www.zenyum.com/vn-vi/invisible-braces
+smileneo,QA,Smileneo Invisible Braces (Qatar),"QAR 6,900","QAR 6,900",,,,,2026-12-22,https://www.smileneo.io/qa/home-en
+wizz,CO,Wizz Standard (Colombia),"$4,150,000 COP","$4,150,000 COP",,,,,2026-12-22,https://www.wizz.life/co/precios
+wizz,CO,Wizz Plus (Colombia),"$4,250,000 COP","$4,250,000 COP",,,,,2026-12-22,https://www.wizz.life/co/precios
+wizz,CO,Wizz Premium (Colombia),"$4,500,000 COP","$4,500,000 COP",,,,,2026-12-22,https://www.wizz.life/co/precios
+moons,CO,Moons Lite (Colombia),COP $5.499.000,COP $5.499.000,,,,,2026-12-22,https://www.mymoons.co/alineadores-invisibles-precio
+moons,CO,Moons Full (Colombia),COP $6.990.000,COP $6.990.000,,,,,2026-12-22,https://www.mymoons.co/alineadores-invisibles-precio
+keepsmiling,CO,"KeepSmiling (Colombia, via an orthodontist)",Provider-set (no list price),Provider-set; KeepSmiling publishes no list price in Colombia,,,,,2026-12-22,https://keepsmiling.com.co/precio-alineadores-invisibles/
+keepsmiling,AR,KeepSmiling (via an accredited orthodontist),"Provider-set (indicative ARS 1,800,000-6,000,000)","Provider-set; KeepSmiling gives an indicative ARS 1,800,000 to 6,000,000 for a full treatment (October 2026), not a quote",,,,,2026-12-16,https://keepsmiling.com.ar/precio-alineadores-invisibles/
+dandy-clear-aligners,US,Dandy Clear Aligners (provider-fitted),Provider-set (not published),Provider-set; Dandy publishes no patient price,,,,,2026-12-16,https://www.meetdandy.com/labs/clear-aligners/
+glidewell-clear-aligners,US,Glidewell Clear Aligners (provider-fitted),Provider-set (not published),Provider-set; Glidewell publishes no patient price,,,,,2026-12-16,https://glidewelldental.com/company/blog/the-real-cost-of-clear-aligners-isnt-the-lab-fee
+kirei-line,JP,"Kirei Line, 24 aligners","¥99,000","¥99,000 (tax included, reference price)",,,,,2026-12-22,https://kireilign.com/price
+kirei-line,JP,"Kirei Line, 48 aligners","¥198,000","¥198,000 (tax included, reference price)",,,,,2026-12-22,https://kireilign.com/price
+kirei-line,JP,"Kirei Line, up to 160 aligners","¥396,000","¥396,000 (tax included, reference price)",,,,,2026-12-22,https://kireilign.com/price
+kirei-line,JP,"Kirei Line, unlimited aligners","¥495,000","¥495,000 (tax included, reference price)",,,,,2026-12-22,https://kireilign.com/price
+dpearl,JP,DPEARL SHORT,"¥308,000","¥308,000 (tax included)",,,,,2026-12-22,https://dpearl.jp/price/
+dpearl,JP,DPEARL STANDARD,"¥429,000","¥429,000 (tax included)",,,,,2026-12-22,https://dpearl.jp/price/
+dpearl,JP,DPEARL LONG,"¥554,400","¥554,400 (tax included)",,,,,2026-12-22,https://dpearl.jp/price/
+dpearl,JP,DPEARL HYBRID,"¥693,000","¥693,000 (tax included)",,,,,2026-12-22,https://dpearl.jp/price/
+dr-clear-aligners,SG,Dr Clear Aligners Mild Case (Singapore),"from SGD 2,350","SGD 2,350",,,,,2026-12-22,https://www.drclearaligners.sg/en/clear-aligners/
+dr-clear-aligners,SG,Dr Clear Aligners Moderate Case (Singapore),"from SGD 3,800","SGD 3,800",,,,,2026-12-22,https://www.drclearaligners.sg/en/clear-aligners/
+dr-clear-aligners,SG,Dr Clear Aligners Complex Case (Singapore),"from SGD 4,800","SGD 4,800",,,,,2026-12-22,https://www.drclearaligners.sg/en/clear-aligners/
+dr-clear-aligners,AU,Dr Clear Aligners Light Case (Australia),"from AUD $1,950","AUD $1,950",,,,,2026-12-16,https://www.drclearaligners.au/en/clear-aligners/
+dr-clear-aligners,AU,Dr Clear Aligners Moderate Case (Australia),"from AUD $3,800","AUD $3,800",,,,,2026-12-16,https://www.drclearaligners.au/en/clear-aligners/
+dr-clear-aligners,AU,Dr Clear Aligners Comprehensive Case (Australia),"from AUD $4,800","AUD $4,800",,,,,2026-12-16,https://www.drclearaligners.au/en/clear-aligners/
+zenyum,MY,ZenyumClear (Malaysia),"RM7,499","RM7,499",,,,,2026-12-22,https://www.zenyum.com/my-en/invisible-braces
+zenyum,TH,ZenyumClear (Thailand),"67,000 baht","67,000 baht",,,,,2026-12-22,https://www.zenyum.com/th-th/invisible-braces
+zenyum,TH,ZenyumClear Plus (Thailand),"99,000-150,000 baht","99,000-150,000 baht",,,,,2026-12-22,https://www.zenyum.com/th-th/invisible-braces
+zenyum,MY,ZenyumClear Plus (Malaysia),"RM11,499 to RM12,999","RM11,499 to RM12,999",,,,,2026-12-22,https://www.zenyum.com/my-en/invisible-braces
+dr-clear-aligners,MY,Dr Clear Aligners (Malaysia),"from RM 5,950","RM 5,950",,,,,2026-12-22,https://www.drclearaligners.my/en/clear-aligners/
+dr-clear-aligners,TH,Dr Clear Aligners (Thailand),"from 34,900 baht","34,900 baht",,,,,2026-12-22,https://www.drclearaligners.co.th/th/faq/
+sov,TW,SOV Lite (one arch),"TWD 59,000","TWD 59,000",,,,,2026-12-22,https://sov.dental/blogs/65b72fe9c5fcdd419ffb1d1a
+sov,TW,SOV Lite (both arches),"TWD 99,000","TWD 99,000",,,,,2026-12-16,https://sov.dental/blogs/65b72fe9c5fcdd419ffb1d1a
+sov,TW,"SOV 4.0 (full mouth, non-extraction)","TWD 160,000 to 190,000","TWD 160,000 to 190,000",,,,,2026-12-16,https://sov.dental/blogs/65b72fe9c5fcdd419ffb1d1a
+sov,TW,SOV Pro (extraction cases),"TWD 220,000 to 250,000","TWD 220,000 to 250,000",,,,,2026-12-16,https://sov.dental/blogs/65b72fe9c5fcdd419ffb1d1a
+hanaravi,JP,hanaravi Basic,"¥300,000 (excl. tax)","¥300,000 excl. tax",,,,,2026-12-22,https://www.hanaravi.jp/
+hanaravi,JP,hanaravi Medium,"¥450,000 (excl. tax)","¥450,000 excl. tax",,,,,2026-12-22,https://www.hanaravi.jp/
+hanaravi,JP,hanaravi Pro,"¥600,000 (excl. tax)","¥600,000 excl. tax",,,,,2026-12-22,https://www.hanaravi.jp/
+ca-clear-aligner,DE,CA Clear Aligner (certified orthodontist),Provider-set (not published),Provider-set; Scheu publishes no patient price,,,,,2026-12-16,https://www.ca-clear-aligner.com/en/b2c/index.html
+32co,UK,32Co (via a partner practice),Provider-set (not published),Provider-set; 32Co publishes no patient price,,,,,2026-12-16,https://www.mobberleyroaddental.co.uk/32co
+orthero,TR,Orthero (provider-fitted),Provider-set (not published),Provider-set; Orthero publishes no patient price,,,,,2026-12-06,https://ortheroaligner.com/seffaf-plak-tedavisi-fiyatlari-2/
+smileunion,DE,smileunion light,"€1,790 (or from €30/mo)","€1,790",,,,,2026-12-22,https://www.smileunion.de/pages/pricing
+smileunion,DE,smileunion medium,"€2,390 (or from €41/mo)","€2,390",,,,,2026-12-16,https://www.smileunion.de/pages/pricing
+smileunion,DE,smileunion complex,"€2,890 (or from €49/mo)","€2,890",,,,,2026-12-16,https://www.smileunion.de/pages/pricing
+lineo,IT,LINEO (provider-fitted),Provider-set (not published),Provider-set; MLabs publishes no patient price,,,,,2026-12-16,https://www.miceriumlab.net/en/terms-and-condition/
+graphy,ES,"Graphy Aligners (Clinica Dental Los Cristianos, Tenerife, Spain)","From €1,999 or from €70/month","From €1,999",,,,,2026-12-22,https://smiletenerife.com/en/prices/
+graphy,UK,MEMORYALIGNER Simple Case (powered by Graphy),"From £2100, from £175/month over 12 months",From £2100,,,,,2026-12-22,https://shapememoryaligners.co.uk/our-prices
+graphy,UK,MEMORYALIGNER Moderate Case (powered by Graphy),"From £2900, from £241.67/month over 12 months",From £2900,,,,,2026-12-22,https://shapememoryaligners.co.uk/our-prices
+graphy,UK,MEMORYALIGNER Advanced Case (powered by Graphy),"From £3900, from £325/month over 12 months",From £3900,,,,,2026-12-22,https://shapememoryaligners.co.uk/our-prices
+smile-aligners,UK,"DayNight Dual Arch (day-time, both arches)","GBP 595 (list GBP 1,025)",GBP 595,,New Year Sale,GBP 565,NY27,2026-12-10,https://www.smilealigners.co.uk/products/daynight-both-arch
+smile-aligners,UK,"DayNight Single Arch (day-time, upper or lower)",GBP 495 (list GBP 925),GBP 495,,New Year Sale,GBP 465,NY27,2026-12-10,https://www.smilealigners.co.uk/products/daynight-one-arch
+smile-aligners,UK,"NightFit Dual Arch (night-time, both arches)","GBP 695 (list GBP 1,125)",GBP 695,,New Year Sale,GBP 665,NY27,2026-12-10,https://www.smilealigners.co.uk/products/night-fit-both-arch
+smile-aligners,UK,"NightFit Single Arch (night-time, upper or lower)","GBP 549 (list GBP 1,049)",GBP 549,,New Year Sale,GBP 519,NY27,2026-12-10,https://www.smilealigners.co.uk/products/night-fit-one-arch
+six-month-smiles,US,6MS Invisible Aligners (via a trained dentist),Provider-set (not published),Provider-set; 6MS publishes no patient price,,,,,2026-12-22,https://sixmonthsmiles.com/cost/
+flash-aligners,IN,"Flash Aligners, mild case (minor gaps or crowding) (Flash's 2026 cost guide)","₹60,000 to ₹95,000","₹60,000 to ₹95,000",,,,,2026-12-04,https://flashaligners.in/clear-aligners-cost-in-india/
+flash-aligners,IN,"Flash Aligners, moderate case (visible misalignment) (Flash's 2026 cost guide)","₹1,00,000 to ₹1,80,000","₹1,00,000 to ₹1,80,000",,,,,2026-12-04,https://flashaligners.in/clear-aligners-cost-in-india/
+flash-aligners,IN,"Flash Aligners, severe case (bite issues, complex rotations) (Flash's 2026 cost guide)","₹1,85,000 to ₹3,50,000","₹1,85,000 to ₹3,50,000",,,,,2026-12-04,https://flashaligners.in/clear-aligners-cost-in-india/
+rejove32,IN,Rejove32 clear aligner packages (partner clinics),"From ₹1,00,000","From ₹1,00,000 (final fee set by the treating doctor)",,,,,2026-12-22,https://rejove32aligners.com/clear-aligners-cost-india/
+snazzy-aligners,IN,Snazzy Classic,"₹49,000","₹49,000",,,,,2026-12-22,https://snazzy.in/pricing
+snazzy-aligners,IN,Snazzy Pro,"₹69,000","₹69,000",,,,,2026-12-22,https://snazzy.in/pricing
+active-aligners,ZA,Active Aligners (South Africa),From R27 000,R27 000 to around R65 000,,,,,2026-12-22,https://www.activealigners.co.za/clear-aligners-active-aligner-faqs/
+invisalign,PH,Invisalign at MetroDental (Metro Manila),"From about ₱170,000","₱170,000 to ₱300,000 (clinic-set)",,,,,2026-12-16,https://www.metrodental.com.ph/invisalign-metro-dental-clinic/
+zenyum,HK,ZenyumClear Lite (Hong Kong),"HK$13,800","HK$13,800",,,,,2026-12-22,https://zenyum.hk/en/pages/pricing
+zenyum,HK,ZenyumClear (Hong Kong),"HK$18,800","HK$18,800",,,,,2026-12-22,https://zenyum.hk/en/pages/pricing
+zenyum,HK,ZenyumClear Plus (Hong Kong),"HK$26,800","HK$26,800",,,,,2026-12-22,https://zenyum.hk/en/pages/pricing
+zenyum,HK,ZenyumClear Extra (Hong Kong),"HK$29,800","HK$29,800",,,,,2026-12-22,https://zenyum.hk/en/pages/pricing
+zenyum,HK,ZenyumClear Ultra (Hong Kong),"HK$49,800","HK$49,800",,,,,2026-12-22,https://zenyum.hk/en/pages/pricing
+beame,HK,Beame Lite,"HK$12,800","HK$12,800",,,,,2026-12-22,https://mybeame.com/reference-price
+beame,HK,Beame Clear,"HK$14,800","HK$14,800",,,,,2026-12-22,https://mybeame.com/reference-price
+beame,HK,Beame PRO,"HK$28,600","HK$28,600",,,,,2026-12-22,https://mybeame.com/reference-price
+beame,HK,Beame Elite,"HK$34,800","HK$34,800",,,,,2026-12-22,https://mybeame.com/reference-price
+lulusmiles,HK,Lulusmiles Lite,"from HK$7,999","HK$7,999",,,,,2026-12-16,https://www.lulusmiles.com/en/products-services/
+lulusmiles,HK,Lulusmiles Basic,"from HK$11,999","HK$11,999",,,,,2026-12-16,https://www.lulusmiles.com/en/products-services/
+lulusmiles,HK,Lulusmiles Plus,"from HK$15,999","HK$15,999",,,,,2026-12-16,https://www.lulusmiles.com/en/products-services/
+lulusmiles,HK,Lulusmiles Pro,"from HK$19,999","HK$19,999",,,,,2026-12-16,https://www.lulusmiles.com/en/products-services/
+invisalign,HK,Invisalign at Home Dental Centre (Hong Kong),"From HK$30,000","From HK$30,000 (clinic-set)",,,,,2026-12-22,https://homedentalhk.com/en/pages/invisalignclearaligner
+smilekaro,PK,Smilekaro clear aligners,"PKR 89,000","PKR 89,000",,,,,2026-12-22,https://smilekaro.com/pages/faqs
+aligno,PK,Aligno clear aligners,"Rs. 100,000 to Rs. 180,000","Rs. 100,000 to Rs. 180,000",,,,,2026-12-22,https://www.aligno.co/
+smileneo,SA,Smileneo Regular (Saudi Arabia),"SAR 7,400","SAR 7,400",,,,,2026-12-22,https://www.smileneo.io/sa/smileneo-makeo
+smileneo,SA,Smileneo Plus (Saudi Arabia),"SAR 9,900","SAR 9,900",,,,,2026-12-22,https://www.smileneo.io/sa/smileneo-makeo
+smileneo,SA,Smileneo MAX (Saudi Arabia),"SAR 11,900","SAR 11,900",,,,,2026-12-22,https://www.smileneo.io/sa/smileneo-makeo
+smileneo,AE,Smileneo Regular (UAE),"AED 7,400","AED 7,400",,,,,2026-12-22,https://www.smileneo.io/ae/smileneo-makeo
