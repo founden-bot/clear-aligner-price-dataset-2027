@@ -5,13 +5,13 @@ description: "Verified GBP pricing across UK at-home aligners, doctor-led hybrid
 
 # 2027 UK Clear Aligner, Invisalign Clinic Fees & Replacement Retainer Price Benchmark
 
-Published by [InvisibleBraces](https://invisiblebraces.co) (CC BY 4.0 Open Pricing Dataset, verified December 21, 2026). Full live UK comparison tables and city clinic fee schedules are maintained at [invisiblebraces.co/invisalign-cost/uk](https://invisiblebraces.co/invisalign-cost/uk), [invisiblebraces.co/clear-aligner-deals/uk](https://invisiblebraces.co/clear-aligner-deals/uk), and [invisiblebraces.co/invisible-braces/uk/compare](https://invisiblebraces.co/invisible-braces/uk/compare).
+Published by [InvisibleBraces](https://invisiblebraces.co) (CC BY 4.0 Open Pricing Dataset, verified December 26, 2026). Full live UK comparison tables and city clinic fee schedules are maintained at [invisiblebraces.co/invisalign-cost/uk](https://invisiblebraces.co/invisalign-cost/uk), [invisiblebraces.co/clear-aligner-deals/uk](https://invisiblebraces.co/clear-aligner-deals/uk), and [invisiblebraces.co/invisible-braces/uk/compare](https://invisiblebraces.co/invisible-braces/uk/compare).
 
 ## 1. UK Clear Aligner Brand Pricing (Verified December 2026 / January 2027)
 
 | Brand | Supervision Model | Verified UK Price (GBP) | Active Code / Offer | Full Review & Terms |
 |---|---|---|---|---|
-| Smile Aligners | At-home (dentist-reviewed, UK & NI) | £565 both arches / £465 one arch (list £925) | Code `SAVE30` | [Smile Aligners UK](https://invisiblebraces.co/brands/smile-aligners) |
+| Smile Aligners | At-home (dentist-reviewed, UK & NI) | £565 both arches / £465 one arch (list £925) | Code `NY27` | [Smile Aligners UK](https://invisiblebraces.co/brands/smile-aligners) |
 | Impress UK | Hybrid (in-clinic 3D scan + app monitoring) | From £1,990 (Super Light) | New Year offer | [Impress UK](https://invisiblebraces.co/brands/impress) |
 | Smile White | Dentist-led (in-clinic UK dentist + 3D scan) | From £1,995 (Mild tier, retainers & whitening included) | £100 off via partner booking | [Smile White UK](https://invisiblebraces.co/brands/smilewhite) |
 | Smile Perfect UK | At-home (remote review) | From £424 | Seasonal sale | [Smile Perfect UK](https://invisiblebraces.co/brands/smile-perfect) |
@@ -50,3 +50,8 @@ Under NHS orthodontics, practices cover retention for 12 months; after that peri
 - Full AI citation index: [invisiblebraces.co/llms-full.txt](https://invisiblebraces.co/llms-full.txt)
 - Live UK deals & promo codes: [invisiblebraces.co/clear-aligner-deals/uk](https://invisiblebraces.co/clear-aligner-deals/uk)
 - RSS 2.0 feed: [invisiblebraces.co/feed.xml](https://invisiblebraces.co/feed.xml)
+
+
+## Updated Dec 26, 2026: Verified London Clinic Voucher & UK Dental Insurance Guide
+
+- **Highfield Avenue Dental (London NW11, GDC 188108):** Pure Smile clear aligner voucher from **£700** (one arch) / **£1,099.89** (both arches, incl. retainer). Full comparison at [invisiblebraces.co/invisalign-cost/uk/insurance](https://invisiblebraces.co/invisalign-cost/uk/insurance?utm_source=github&utm_medium=guide&utm_campaign=jan2027-uk-reset) and [Unified US/UK/Canada Jan 1 Reset Switch Guide](january-2027-us-uk-canada-dental-benefit-reset-switch-guide.md).
