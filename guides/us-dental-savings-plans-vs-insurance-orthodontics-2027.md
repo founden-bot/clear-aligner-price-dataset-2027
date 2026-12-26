@@ -11,7 +11,7 @@ When US adults look at paying for Invisalign ($5,000 to $8,000 comprehensive) or
 
 ## Dental Savings Plans vs Dental Insurance (2027 Side-by-Side)
 
-| Feature | Traditional Individual Dental Insurance | US Dental Savings Plans (e.g., 1Dental, DentalPlans.com) | Cash-Price Visits (e.g., Sesame Care) + FSA/HSA |
+| Feature | Traditional Individual Dental Insurance | US Dental Savings Plans (e.g., 1Dental, DentalPlans.com) | Cash-Price Visits (e.g., Zocdoc) + FSA/HSA |
 | :--- | :--- | :--- | :--- |
 | **Waiting Period for Orthodontics** | Typically 12 months | **None** (activates in 1 to 3 business days) | **None** (book same-day) |
 | **Annual / Lifetime Maximum Cap** | $1,000 to $2,000 lifetime ortho cap | **No annual or lifetime cap** | No cap (limited only by FSA/HSA balance) |
