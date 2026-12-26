@@ -87,6 +87,7 @@
         "cdcp_adult_orthodontics_covered": false
       },
       "aligners_verified_dec_2026": [
+        { "brand": "Trillium Smile Dentistry (Greater Toronto Area / Mississauga Clinic Voucher)", "model": "In-clinic Moderate Invisalign flat-fee voucher (Groupon, 4.7 stars / 75+ reviews)", "voucher_cad": 29, "flat_fee_cad": 3499, "url": "https://invisiblebraces.co/invisible-braces/canada/toronto" },
         { "brand": "AlignerCo Canada", "model": "At-home (dentist-reviewed)", "dual_arch_cad": 1025, "night_dual_cad": 1125, "list_dual_cad": 1500, "url": "https://invisiblebraces.co/invisible-braces/canada" },
         { "brand": "NewSmile Canada", "model": "At-home (dentist-reviewed, ships in CAD)", "dual_arch_cad": 1699, "night_dual_cad": 1899, "list_dual_cad": 2099, "url": "https://invisiblebraces.co/invisible-braces/canada" }
       ],
