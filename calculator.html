@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>2027 Clear Aligner, Retainer &amp; FSA/HSA Dental Cost Calculator | InvisibleBraces</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8fafc;
+    --border: #e2e8f0;
+    --ink: #0f172a;
+    --muted: #475569;
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+  }
+  h1 { font-size: 1.65rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 20px; font-size: 0.98rem; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+  }
+  label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--muted); margin-bottom: 5px; }
+  select, input[type="number"] {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--ink);
+    font-size: 0.95rem;
+  }
+  .summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .stat {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+  }
+  .stat .k { font-size: 0.78rem; color: var(--muted); }
+  .stat .v { font-size: 1.35rem; font-weight: 700; margin-top: 2px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  th, td {
+    text-align: left;
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+  }
+  th { background: var(--surface); font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+  tr:last-child td { border-bottom: 0; }
+  .btn {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--primary-hover); }
+  .pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+  }
+  .footer-note {
+    margin-top: 16px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .footer-note a { color: var(--primary); }
+  @media (max-width: 600px) {
+    th:nth-child(2), td:nth-child(2) { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>2027 Clear Aligner, Retainer &amp; FSA/HSA Cost Calculator</h1>
+  <p class="lead">Estimate your real net out-of-pocket price for clear aligners, replacement retainers, or in-office Invisalign after January 1, 2027 FSA/HSA limits (IRS Rev. Proc. 2026-35 &amp; 2026-24) and orthodontic insurance.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="market">Country / Market</label>
+        <select id="market">
+          <option value="US" selected>United States (USD)</option>
+          <option value="UK">United Kingdom (GBP)</option>
+          <option value="CA">Canada (CAD)</option>
+          <option value="AU">Australia (AUD)</option>
+        </select>
+      </div>
+      <div>
+        <label for="category">What you need</label>
+        <select id="category">
+          <option value="aligners" selected>At-home clear aligners</option>
+          <option value="retainers">Replacement retainers / night guards</option>
+          <option value="invisalign">In-office Invisalign (US state avg)</option>
+        </select>
+      </div>
+      <div id="stateWrap">
+        <label for="usState">US State (for Invisalign avg)</label>
+        <select id="usState"></select>
+      </div>
+      <div id="fsaWrap">
+        <label for="fsa">2027 Health FSA ($0 to $3,500)</label>
+        <input id="fsa" type="number" min="0" max="4200" step="50" value="1000" />
+      </div>
+      <div id="hsaWrap">
+        <label for="hsa">2027 HSA Balance ($0 to $9,000)</label>
+        <input id="hsa" type="number" min="0" max="9000" step="100" value="500" />
+      </div>
+      <div>
+        <label for="ortho">Dental Ortho / Benefit Coverage</label>
+        <input id="ortho" type="number" min="0" max="4000" step="100" value="0" />
+      </div>
+    </div>
+  </div>
+
+  <div class="summary" id="summary"></div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Option</th>
+        <th>Notes / Code</th>
+        <th>Published Price</th>
+        <th>Est. Net After Benefits</th>
+        <th>Full Details</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p class="footer-note">
+    Powered by the CC BY 4.0 <a href="https://invisiblebraces.co/data/2027" target="_blank" rel="noopener">InvisibleBraces 2027 Price Dataset</a> (95 brands, 221 plans, 52 retainer labs, 51 US states). Open the full interactive <a href="https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" target="_blank" rel="noopener">2027 FSA/HSA &amp; Ortho Benefit Stacker on InvisibleBraces.co</a> for live clinic vouchers and side-by-side comparisons. Some links on InvisibleBraces are from partners and may earn a commission.
+  </p>
+</div>
+
+<script>
+const US_STATES = [{"s": "Alabama", "a": 4751, "u": "https://invisiblebraces.co/invisalign-cost/state/alabama"}, {"s": "Alaska", "a": 4878, "u": "https://invisiblebraces.co/invisalign-cost/state/alaska"}, {"s": "Arizona", "a": 4796, "u": "https://invisiblebraces.co/invisalign-cost/state/arizona"}, {"s": "Arkansas", "a": 5250, "u": "https://invisiblebraces.co/invisalign-cost/state/arkansas"}, {"s": "California", "a": 5399, "u": "https://invisiblebraces.co/invisalign-cost/state/california"}, {"s": "Colorado", "a": 5870, "u": "https://invisiblebraces.co/invisalign-cost/state/colorado"}, {"s": "Connecticut", "a": 5019, "u": "https://invisiblebraces.co/invisalign-cost/state/connecticut"}, {"s": "Delaware", "a": 5447, "u": "https://invisiblebraces.co/invisalign-cost/state/delaware"}, {"s": "District of Columbia", "a": 5337, "u": "https://invisiblebraces.co/invisalign-cost/state/district-of-columbia"}, {"s": "Florida", "a": 5577, "u": "https://invisiblebraces.co/invisalign-cost/state/florida"}, {"s": "Georgia", "a": 4651, "u": "https://invisiblebraces.co/invisalign-cost/state/georgia"}, {"s": "Hawaii", "a": 6192, "u": "https://invisiblebraces.co/invisalign-cost/state/hawaii"}, {"s": "Idaho", "a": 5538, "u": "https://invisiblebraces.co/invisalign-cost/state/idaho"}, {"s": "Illinois", "a": 5238, "u": "https://invisiblebraces.co/invisalign-cost/state/illinois"}, {"s": "Indiana", "a": 5070, "u": "https://invisiblebraces.co/invisalign-cost/state/indiana"}, {"s": "Iowa", "a": 4861, "u": "https://invisiblebraces.co/invisalign-cost/state/iowa"}, {"s": "Kansas", "a": 5071, "u": "https://invisiblebraces.co/invisalign-cost/state/kansas"}, {"s": "Kentucky", "a": 5253, "u": "https://invisiblebraces.co/invisalign-cost/state/kentucky"}, {"s": "Louisiana", "a": 4822, "u": "https://invisiblebraces.co/invisalign-cost/state/louisiana"}, {"s": "Maine", "a": 5453, "u": "https://invisiblebraces.co/invisalign-cost/state/maine"}, {"s": "Maryland", "a": 5839, "u": "https://invisiblebraces.co/invisalign-cost/state/maryland"}, {"s": "Massachusetts", "a": 4494, "u": "https://invisiblebraces.co/invisalign-cost/state/massachusetts"}, {"s": "Michigan", "a": 4342, "u": "https://invisiblebraces.co/invisalign-cost/state/michigan"}, {"s": "Minnesota", "a": 5274, "u": "https://invisiblebraces.co/invisalign-cost/state/minnesota"}, {"s": "Mississippi", "a": 5658, "u": "https://invisiblebraces.co/invisalign-cost/state/mississippi"}, {"s": "Missouri", "a": 4966, "u": "https://invisiblebraces.co/invisalign-cost/state/missouri"}, {"s": "Montana", "a": 4024, "u": "https://invisiblebraces.co/invisalign-cost/state/montana"}, {"s": "Nebraska", "a": 5721, "u": "https://invisiblebraces.co/invisalign-cost/state/nebraska"}, {"s": "Nevada", "a": 4938, "u": "https://invisiblebraces.co/invisalign-cost/state/nevada"}, {"s": "New Hampshire", "a": 4868, "u": "https://invisiblebraces.co/invisalign-cost/state/new-hampshire"}, {"s": "New Jersey", "a": 4661, "u": "https://invisiblebraces.co/invisalign-cost/state/new-jersey"}, {"s": "New Mexico", "a": 5934, "u": "https://invisiblebraces.co/invisalign-cost/state/new-mexico"}, {"s": "New York", "a": 6177, "u": "https://invisiblebraces.co/invisalign-cost/state/new-york"}, {"s": "North Carolina", "a": 5452, "u": "https://invisiblebraces.co/invisalign-cost/state/north-carolina"}, {"s": "North Dakota", "a": 4118, "u": "https://invisiblebraces.co/invisalign-cost/state/north-dakota"}, {"s": "Ohio", "a": 4044, "u": "https://invisiblebraces.co/invisalign-cost/state/ohio"}, {"s": "Oklahoma", "a": 4606, "u": "https://invisiblebraces.co/invisalign-cost/state/oklahoma"}, {"s": "Oregon", "a": 5290, "u": "https://invisiblebraces.co/invisalign-cost/state/oregon"}, {"s": "Pennsylvania", "a": 3800, "u": "https://invisiblebraces.co/invisalign-cost/state/pennsylvania"}, {"s": "Rhode Island", "a": 6516, "u": "https://invisiblebraces.co/invisalign-cost/state/rhode-island"}, {"s": "South Carolina", "a": 6084, "u": "https://invisiblebraces.co/invisalign-cost/state/south-carolina"}, {"s": "South Dakota", "a": 5996, "u": "https://invisiblebraces.co/invisalign-cost/state/south-dakota"}, {"s": "Tennessee", "a": 5409, "u": "https://invisiblebraces.co/invisalign-cost/state/tennessee"}, {"s": "Texas", "a": 3967, "u": "https://invisiblebraces.co/invisalign-cost/state/texas"}, {"s": "Utah", "a": 3668, "u": "https://invisiblebraces.co/invisalign-cost/state/utah"}, {"s": "Vermont", "a": 5076, "u": "https://invisiblebraces.co/invisalign-cost/state/vermont"}, {"s": "Virginia", "a": 4837, "u": "https://invisiblebraces.co/invisalign-cost/state/virginia"}, {"s": "Washington", "a": 5412, "u": "https://invisiblebraces.co/invisalign-cost/state/washington"}, {"s": "West Virginia", "a": 4259, "u": "https://invisiblebraces.co/invisalign-cost/state/west-virginia"}, {"s": "Wisconsin", "a": 5655, "u": "https://invisiblebraces.co/invisalign-cost/state/wisconsin"}, {"s": "Wyoming", "a": 5722, "u": "https://invisiblebraces.co/invisalign-cost/state/wyoming"}];
+
+const CATALOG = {
+  US: {
+    sym: "$",
+    aligners: [
+      { name: "Primesmile (Dual Arch)", note: "Code INVISIBLEBRACES25 ($25 off) | FSA/HSA", price: 674, url: "https://invisiblebraces.co/brands/primesmile/discount-code" },
+      { name: "AlignerCo (SmileAdvantage)", note: "All-day remote aligners | FSA/HSA", price: 695, url: "https://invisiblebraces.co/brands/alignerco" },
+      { name: "Aligner32 (Dual Arch)", note: "At-home remote review | FSA/HSA", price: 725, url: "https://invisiblebraces.co/brands/aligner32" },
+      { name: "NewSmile (Fast Track)", note: "Includes impression kit & retainer | FSA/HSA", price: 895, url: "https://invisiblebraces.co/brands/newsmile" },
+      { name: "SmileSet (All-Day)", note: "Direct checkout FSA/HSA MCC 8021", price: 1395, url: "https://invisiblebraces.co/brands/smileset" },
+      { name: "Smiles Club (Dual Arch)", note: "Code 1599INVIS | Kit + final retainer", price: 1599, url: "https://invisiblebraces.co/brands/smiles-club/discount-code" }
+    ],
+    retainers: [
+      { name: "SmileSet Impression Kit", note: "Small remaining FSA balance ($40 sale)", price: 40, url: "https://invisiblebraces.co/guides/clear-aligner-impression-kits-compared-2027" },
+      { name: "TeethNightGuard.com", note: "Custom clear retainers & guards | FSA/HSA", price: 110, url: "https://invisiblebraces.co/retainers" },
+      { name: "JS Dental Lab", note: "Custom bruxism night guard | FSA/HSA", price: 135, url: "https://invisiblebraces.co/guides/custom-night-guard-vs-boil-and-bite-bruxism" },
+      { name: "Sentinel Mouthguards", note: "Custom retainers & guards | FSA/HSA", price: 140, url: "https://invisiblebraces.co/guides/sentinel-mouthguards-vs-teethnightguard-retainers" },
+      { name: "SmileSet Return Retainers", note: "For former SmileDirectClub / Byte wearers", price: 159, url: "https://invisiblebraces.co/retainers/closed-brands" }
+    ]
+  },
+  UK: {
+    sym: "£",
+    aligners: [
+      { name: "Smile Aligners UK", note: "UK at-home aligners (check live codes)", price: 495, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+      { name: "Caspersmile (Single Arch)", note: "All-day UK clear aligners", price: 599, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+      { name: "Caspersmile (Dual Arch)", note: "All-day UK dual arch", price: 675, url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+      { name: "SmileWhite (Moderate)", note: "Dentist-delivered UK clear aligners", price: 2795, url: "https://invisiblebraces.co/invisalign-cost/uk" }
+    ],
+    retainers: [
+      { name: "UK Custom Online Retainers", note: "Compare UK retainer & night-guard labs", price: 99, url: "https://invisiblebraces.co/retainers/uk" },
+      { name: "Venneir UK Retainers", note: "Custom clear retainers shipped in UK", price: 119, url: "https://invisiblebraces.co/guides/venneir-vs-sleeppro-uk-retainers-night-guards" }
+    ]
+  },
+  CA: {
+    sym: "C$",
+    aligners: [
+      { name: "AlignerCo Canada (All-Day)", note: "SmileAdvantage Canada", price: 1500, url: "https://invisiblebraces.co/invisalign-cost/canada" },
+      { name: "AlignerCo Canada (Night)", note: "NightAdvantage Canada", price: 1600, url: "https://invisiblebraces.co/invisalign-cost/canada" },
+      { name: "NewSmile Canada (Day)", note: "Fast Track Canada", price: 2099, url: "https://invisiblebraces.co/invisalign-cost/canada" },
+      { name: "Toronto GTA Invisalign Voucher", note: "Verified flat-fee clinic option", price: 3499, url: "https://invisiblebraces.co/invisible-braces/canada/toronto" }
+    ],
+    retainers: [
+      { name: "Canada Online Retainer Labs", note: "Compare labs shipping custom trays to Canada", price: 165, url: "https://invisiblebraces.co/retainers" }
+    ]
+  },
+  AU: {
+    sym: "AU$",
+    aligners: [
+      { name: "Smileie Australia (Single Arch)", note: "Day-time clear aligners AU", price: 1137, url: "https://invisiblebraces.co/invisible-braces/australia" },
+      { name: "SmilePath Australia", note: "At-home clear aligners AU", price: 1245, url: "https://invisiblebraces.co/invisible-braces/australia" },
+      { name: "SmilePath NightOnly AU", note: "Nighttime dual arch", price: 1445, url: "https://invisiblebraces.co/invisible-braces/australia" }
+    ],
+    retainers: [
+      { name: "Australia Retainer & Night Guard Labs", note: "Compare labs shipping to Australia", price: 175, url: "https://invisiblebraces.co/retainers" }
+    ]
+  }
+};
+
+const stateSel = document.getElementById("usState");
+US_STATES.forEach((st) => {
+  const opt = document.createElement("option");
+  opt.value = st.s;
+  opt.textContent = st.s + " ($" + st.a.toLocaleString() + " avg)";
+  if (st.s === "California") opt.selected = true;
+  stateSel.appendChild(opt);
+});
+
+function render() {
+  const mkt = document.getElementById("market").value;
+  const cat = document.getElementById("category").value;
+  const isUS = mkt === "US";
+  document.getElementById("fsaWrap").style.display = isUS ? "block" : "none";
+  document.getElementById("hsaWrap").style.display = isUS ? "block" : "none";
+  document.getElementById("stateWrap").style.display = (isUS && cat === "invisalign") ? "block" : "none";
+
+  const fsa = isUS ? Math.max(0, Number(document.getElementById("fsa").value || 0)) : 0;
+  const hsa = isUS ? Math.max(0, Number(document.getElementById("hsa").value || 0)) : 0;
+  const ortho = Math.max(0, Number(document.getElementById("ortho").value || 0));
+  const totalBenefits = fsa + hsa + ortho;
+  const sym = CATALOG[mkt].sym;
+
+  let items = [];
+  if (cat === "invisalign" && isUS) {
+    const st = US_STATES.find(x => x.s === stateSel.value) || US_STATES[0];
+    items = [
+      { name: "In-Office Invisalign (" + st.s + " Avg)", note: "Statewide verified clinic average", price: st.a, url: st.u },
+      { name: "US Clinic Invisalign Vouchers & Financing", note: "Compare local promos + dental savings plans", price: Math.round(st.a * 0.78), url: "https://invisiblebraces.co/invisalign-cost" },
+      ...CATALOG.US.aligners.slice(0, 3)
+    ];
+  } else if (cat === "invisalign") {
+    items = CATALOG[mkt].aligners;
+  } else {
+    items = CATALOG[mkt][cat] || CATALOG[mkt].aligners;
+  }
+
+  const lowest = Math.min(...items.map(i => i.price));
+  const lowestNet = Math.max(0, lowest - totalBenefits);
+  const estTaxSaved = isUS ? Math.round(Math.min(lowest, fsa + hsa) * 0.25) : 0;
+
+  document.getElementById("summary").innerHTML = `
+    <div class="stat"><div class="k">Total Benefits Applied</div><div class="v">${sym}${totalBenefits.toLocaleString()}</div></div>
+    <div class="stat"><div class="k">Lowest Published Option</div><div class="v">${sym}${lowest.toLocaleString()}</div></div>
+    <div class="stat"><div class="k">Lowest Net Cash Needed</div><div class="v">${sym}${lowestNet.toLocaleString()}</div></div>
+    ${isUS ? `<div class="stat"><div class="k">Est. Pre-Tax Savings (25%)</div><div class="v">~${sym}${estTaxSaved.toLocaleString()}</div></div>` : ""}
+  `;
+
+  document.getElementById("rows").innerHTML = items.map(it => {
+    const net = Math.max(0, it.price - totalBenefits);
+    return `<tr>
+      <td><strong>${it.name}</strong></td>
+      <td><span class="pill">${it.note}</span></td>
+      <td>${sym}${it.price.toLocaleString()}</td>
+      <td><strong>${sym}${net.toLocaleString()}</strong></td>
+      <td><a class="btn" href="${it.url}" target="_blank" rel="noopener">Compare live</a></td>
+    </tr>`;
+  }).join("");
+}
+
+["market", "category", "usState", "fsa", "hsa", "ortho"].forEach(id => {
+  document.getElementById(id).addEventListener("input", render);
+  document.getElementById(id).addEventListener("change", render);
+});
+render();
+</script>
+</body>
+</html>
