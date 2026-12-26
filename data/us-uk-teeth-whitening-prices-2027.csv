@@ -1,0 +1,15 @@
+market,category,provider_or_benchmark,price_display,currency,fsa_hsa_eligible,promo_code,source_url
+US,Dentist average whitening,US dentist average (typically $395 to $1035),605.00,USD,No (cosmetic under IRS Pub. 502),,https://invisiblebraces.co/retainers/whitening-trays
+US,Custom mail-order trays + gel,TeethNightGuard.com (upper + lower trays + 4 gel syringes),109.99,USD,No (cosmetic whitening; retainers/night guards ARE eligible),INVISIBLEBRACES (10% off + free US shipping),https://invisiblebraces.co/retainers/whitening-trays
+US,Custom mail-order trays only,TeethNightGuard.com (upper + lower trays without gel),99.99,USD,No (cosmetic whitening),INVISIBLEBRACES (10% off + free US shipping),https://invisiblebraces.co/retainers/whitening-trays
+US,Custom mail-order trays + gel,Smile Brilliant (upper + lower trays + 3 gel syringes),149.95,USD,No (cosmetic whitening),,https://invisiblebraces.co/retainers/whitening-trays
+US,At-home whitening kit,SNOW (21 treatments; 7 treatments $29),44.00,USD,No (cosmetic whitening),,https://invisiblebraces.co/retainers/whitening-trays
+US,At-home LED whitening kit,Auraglow LED Teeth Whitening Kit (booster $30),60.00,USD,No (cosmetic whitening),,https://invisiblebraces.co/retainers/whitening-trays
+US,Optical tone corrector,Hismile V34 Colour Corrector Serum,Varies,USD,No (cosmetic whitening),,https://invisiblebraces.co/retainers/whitening-trays
+UK,Dentist home custom trays + gel,UK 90-clinic median (range £217 to £500),390.00,GBP,N/A (UK private dental),,https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,Dentist in-chair whitening,UK 29-clinic median (range £250 to £840),629.00,GBP,N/A (UK private dental),,https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,Dentist premium shade-guarantee kit,UK 27-clinic median e.g. Enlighten (£549 to £868),650.00,GBP,N/A (UK private dental),,https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,Postal custom trays (trays only),SleepPro (both arches £91.50; one arch £47.99),91.50,GBP,N/A (UK law limits OTC gel to 0.1% H2O2),,https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,Postal custom trays / retainers,Venneir (single arch from £69.95; Essix retainer set £99.95),69.95,GBP,N/A (UK private dental),,https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,OTC whitening strips,Spotlight Oral Care 14-Day Whitening Strips (UK & IE),30% off with code,GBP,N/A,DEALSTRIPS (30% off strips),https://invisiblebraces.co/retainers/uk/whitening-trays
+UK,OTC optical tone corrector,Hismile UK V34 Colour Corrector Serum,Varies,GBP,N/A,,https://invisiblebraces.co/retainers/uk/whitening-trays
