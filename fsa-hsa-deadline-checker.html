@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dec 26 to Jan 5 Dental Benefit &amp; FSA/HSA Spend Checker (US, UK, Canada) | InvisibleBraces</title>
+<meta name="description" content="Check IRS Pub. 502 FSA/HSA eligibility for clear aligners, replacement retainers, and teeth whitening, plus verified Dec 26 to Jan 5 US, UK, and Canada prices." />
+<style>
+  :root { --bg:#fff; --surface:#f8fafc; --border:#e2e8f0; --ink:#0f172a; --muted:#475569; --primary:#1d4ed8; --radius:12px; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:0 0 8px; letter-spacing:-0.02em; }
+  .lead { color:var(--muted); margin:0 0 18px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:18px; margin-bottom:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; }
+  label { display:block; font-size:0.82rem; font-weight:600; color:var(--muted); margin-bottom:4px; }
+  select, input[type="number"] { width:100%; padding:9px 10px; border:1px solid var(--border); border-radius:8px; background:#fff; color:var(--ink); font-size:0.95rem; }
+  .verdict { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:16px; margin-bottom:16px; }
+  .verdict h2 { font-size:1.1rem; margin:0 0 6px; }
+  .verdict p { margin:0; color:var(--muted); font-size:0.94rem; }
+  .list { display:grid; gap:10px; }
+  .row { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:14px 16px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .row .name { font-weight:700; font-size:0.98rem; }
+  .row .meta { font-size:0.86rem; color:var(--muted); margin-top:2px; }
+  .row .right { display:flex; align-items:center; gap:12px; }
+  .price { font-weight:700; font-size:1.05rem; white-space:nowrap; }
+  .btn { display:inline-block; background:var(--primary); color:#fff; text-decoration:none; padding:8px 13px; border-radius:8px; font-size:0.85rem; font-weight:600; white-space:nowrap; }
+  .note { margin-top:18px; font-size:0.82rem; color:var(--muted); }
+  .note a { color:var(--primary); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Dec 26 to Jan 5 Dental Benefit &amp; FSA/HSA Spend Checker</h1>
+  <p class="lead">Decide what to buy before December 31 or when January 1, 2027 benefits reset across the United States, United Kingdom, and Canada.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="US" selected>United States (FSA / HSA)</option>
+          <option value="UK">United Kingdom (GBP)</option>
+          <option value="CA">Canada (CAD / Employer Plan)</option>
+        </select>
+      </div>
+      <div>
+        <label for="need">Treatment or item</label>
+        <select id="need">
+          <option value="aligners" selected>Clear aligners (at-home / hybrid)</option>
+          <option value="retainers">Replacement retainers / night guards</option>
+          <option value="whitening">Teeth whitening (trays or kits)</option>
+          <option value="invisalign">In-office Invisalign (clinic fees)</option>
+        </select>
+      </div>
+      <div id="balWrap">
+        <label for="bal">Leftover 2026 FSA Balance ($)</label>
+        <input id="bal" type="number" min="0" max="5000" step="50" value="900" />
+      </div>
+    </div>
+  </div>
+
+  <div class="verdict" id="verdict"></div>
+  <div class="list" id="offers"></div>
+
+  <p class="note">
+    Source: <a href="https://invisiblebraces.co/clear-aligners-fsa-hsa" target="_blank" rel="noopener">InvisibleBraces</a> (IRS Pub. 502, Pub. 969, Rev. Proc. 2025-32, 2026-35, 2026-24; verified December 26, 2026). Full interactive tax + insurance calculator: <a href="https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" target="_blank" rel="noopener">2027 FSA/HSA Benefit Stacker</a>. Some of the links on InvisibleBraces are from our partners; we might earn a commission if you click one.
+  </p>
+</div>
+<script>
+const DATA = {
+  US: {
+    aligners: {
+      title: "Eligible for US Health FSA, Limited-Purpose FSA, and HSA (IRS Pub. 502)",
+      body: (b) => {
+        const atRisk = Math.max(0, b - 680);
+        return (atRisk > 0
+          ? `About $${atRisk.toLocaleString()} of your $${b.toLocaleString()} 2026 FSA sits above the $680 IRS carryover cap (Rev. Proc. 2025-32) unless your plan uses a 2.5-month grace period instead. `
+          : `Your $${b.toLocaleString()} balance fits inside the $680 IRS 2026 carryover cap if your employer offers carryover (plans offer carryover or a grace period, never both). `) +
+          "On January 1, 2027, up to $3,500 in new health FSA elections is spendable from day one (uniform coverage rule, Rev. Proc. 2026-35), and 2027 HSA limits are $4,500 self-only / $9,000 family.";
+      },
+      items: [
+        { name: "Primesmile Dual-Arch Aligners", meta: "Code INVISIBLEBRACES25 ($25 off) | Accepts HSA/FSA via Shop Pay", price: "$674", url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+        { name: "AlignerCo Clear Aligners", meta: "Accepts FSA/HSA debit cards | Supports split payment across cards", price: "$695", url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+        { name: "NewSmile Fast Track Aligners", meta: "FSA/HSA eligible | Includes impression kit and retainers", price: "$895", url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+        { name: "SmileSet Clear Aligners", meta: "MCC 8021 direct FSA/HSA checkout | Military from $998", price: "$1,395", url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" },
+        { name: "Smiles Club Clear Aligners", meta: "Reader price with code 1599INVIS", price: "$1,599", url: "https://invisiblebraces.co/clear-aligners-fsa-hsa" }
+      ]
+    },
+    retainers: {
+      title: "Eligible for US Health FSA, Limited-Purpose FSA, and HSA (IRS Pub. 502)",
+      body: () => "Replacement Essix/clear retainers and custom bruxism night guards are one of the fastest ways to spend $125 to $270 of expiring 2026 FSA funds before December 31 without booking a clinic visit.",
+      items: [
+        { name: "AlignerCo Replacement Retainers", meta: "Custom clear retainers | Home impression kit", price: "$125", url: "https://invisiblebraces.co/retainers" },
+        { name: "NewSmile Replacement Retainers", meta: "$129 to $149 per set ($99 for members)", price: "$129", url: "https://invisiblebraces.co/retainers" },
+        { name: "JS Dental Lab Retainers & Night Guards", meta: "Custom lab trays | FSA/HSA eligible", price: "$189", url: "https://invisiblebraces.co/retainers" },
+        { name: "Sentinel Mouthguards", meta: "Custom retainers & guards | FSA/HSA eligible", price: "$208.25", url: "https://invisiblebraces.co/retainers" },
+        { name: "Cheeky Retainers & Guards", meta: "Custom lab retainers | FSA/HSA eligible", price: "$238", url: "https://invisiblebraces.co/retainers" },
+        { name: "TeethNightGuard.com Retainers", meta: "10% off + free US shipping with code INVISIBLEBRACES", price: "$269.99", url: "https://invisiblebraces.co/retainers" }
+      ]
+    },
+    whitening: {
+      title: "NOT Eligible for US FSA or HSA (Cosmetic Exclusion, IRS Pub. 502)",
+      body: () => "Standalone cosmetic teeth whitening cannot be paid with pre-tax US FSA or HSA dollars. Keep your FSA/HSA funds for eligible aligners, retainers, or night guards, and compare verified post-tax whitening prices below instead of paying the $605 US dentist average.",
+      items: [
+        { name: "SNOW At-Home Whitening", meta: "21 treatments ($29 for 7) | Post-tax", price: "$44", url: "https://invisiblebraces.co/retainers/whitening-trays" },
+        { name: "Auraglow LED Teeth Whitening Kit", meta: "Booster $30 | Free US shipping", price: "$60", url: "https://invisiblebraces.co/retainers/whitening-trays" },
+        { name: "TeethNightGuard.com Custom Trays + 4 Gel Syringes", meta: "$99.99 trays only | 10% off + free US shipping w/ INVISIBLEBRACES", price: "$109.99", url: "https://invisiblebraces.co/retainers/whitening-trays" },
+        { name: "Smile Brilliant Custom Trays + 3 Gel Syringes", meta: "Home impression kit mailed both ways", price: "$149.95", url: "https://invisiblebraces.co/retainers/whitening-trays" },
+        { name: "US Dentist Whitening Benchmark", meta: "Typical range $395 to $1,035 (in-chair costs most)", price: "$605 avg", url: "https://invisiblebraces.co/retainers/whitening-trays" }
+      ]
+    },
+    invisalign: {
+      title: "Eligible for US FSA, HSA, Dental Savings Plans, and Split-Year Payments",
+      body: () => "In-office Invisalign qualifies for FSA/HSA and employer orthodontic insurance. Check your FSA administrator's orthodontic prepayment rule (IFEBP / Prop. Reg. 1.125-5(k)(3)) before splitting a December down payment and January 1 balance.",
+      items: [
+        { name: "2027 FSA/HSA & Insurance Benefit Stacker", meta: "Combine $3,500 FSA, $4,500/$9,000 HSA, ortho max & dental savings", price: "Free tool", url: "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker" },
+        { name: "Split-Year Orthodontics Guide (Dec 31 + Jan 1)", meta: "How to combine 2026 and 2027 FSA limits lawfully", price: "Guide", url: "https://invisiblebraces.co/guides/fsa-split-year-orthodontics-dec-31-jan-1" },
+        { name: "US Invisalign Cost by State & Clinic Vouchers", meta: "Compare 51 state averages, 1Dental, DentalPlans & local vouchers", price: "$3,668 to $6,516", url: "https://invisiblebraces.co/invisalign-cost" }
+      ]
+    }
+  },
+  UK: {
+    aligners: {
+      title: "UK Private Clear Aligners (NHS Excludes Adult Cosmetic Orthodontics)",
+      body: () => "Across 170 UK clinics that publish Invisalign fees, the median starting fee is £2,999 (full median £4,000; entry from £950 in Norwich). Direct and hybrid UK alternatives start far lower for eligible mild-to-moderate cases.",
+      items: [
+        { name: "Smile Aligners UK (Single Arch)", meta: "Use reader code INVISIBLE30 (£30 off, list £925)", price: "£465", url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+        { name: "Smile Aligners UK (Dual Arch)", meta: "Use reader code INVISIBLE30 (£30 off, list £1,025)", price: "£565", url: "https://invisiblebraces.co/clear-aligner-deals/uk" },
+        { name: "Impress UK (Clinic-Scanned Hybrid)", meta: "In-person clinic scan + orthodontist supervision", price: "From £1,890", url: "https://invisiblebraces.co/invisible-braces/uk" }
+      ]
+    },
+    retainers: {
+      title: "UK Postal Replacement Retainers & Night Guards",
+      body: () => "Compare UK postal dental labs that accept home impressions or STL scan files against private clinic retainer fees.",
+      items: [
+        { name: "Venneir UK Single Arch Retainer", meta: "Custom clear Essix retainer made in UK lab", price: "£69.95", url: "https://invisiblebraces.co/retainers/uk" },
+        { name: "Venneir UK Dual-Arch Set (1mm / 1.5mm)", meta: "£99.95 (1mm) or £119.95 (1.5mm) | Impression kit or STL", price: "£99.95", url: "https://invisiblebraces.co/retainers/uk" },
+        { name: "SleepPro UK Custom Retainers & Trays", meta: "UK lab trays and snoring/guard appliances", price: "From £47.99", url: "https://invisiblebraces.co/retainers/uk" }
+      ]
+    },
+    whitening: {
+      title: "UK Teeth Whitening Prices (90 Published UK Clinic Fee Lists Checked)",
+      body: () => "UK regulations cap over-the-counter whitening gel at 0.1% hydrogen peroxide; stronger whitening gel must come from a GDC-registered dentist. Compare 90 clinic fees against postal trays and OTC strips.",
+      items: [
+        { name: "Spotlight Oral Care 14-Day Strips (UK & IE)", meta: "30% off strips with code DEALSTRIPS", price: "30% off", url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+        { name: "SleepPro Custom Whitening Trays (Trays Only)", meta: "Both arches £91.50 (£47.99 one arch; pair with dentist gel)", price: "£91.50", url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+        { name: "UK Dentist Home Kit Median (90 Clinics)", meta: "Custom trays + regulated gel (range £217 to £500)", price: "£390 median", url: "https://invisiblebraces.co/retainers/uk/whitening-trays" },
+        { name: "UK In-Chair / Enlighten Median", meta: "In-chair £629 median (29 clinics); Enlighten £650 (27 clinics)", price: "£629 to £650", url: "https://invisiblebraces.co/retainers/uk/whitening-trays" }
+      ]
+    },
+    invisalign: {
+      title: "UK Invisalign Clinic Fees (170 Clinics Across 39+ Cities)",
+      body: () => "Compare published clinic fee lists in London, Manchester, Edinburgh, Bristol, and nationwide, plus live Groupon UK clinic vouchers.",
+      items: [
+        { name: "All 170 UK Published Invisalign Clinic Fees", meta: "Median £2,999 starting, £4,000 full, lowest £950 (Norwich)", price: "From £950", url: "https://invisiblebraces.co/invisalign-cost/uk" },
+        { name: "UK Clear Aligner Deals & Clinic Vouchers", meta: "Includes live Groupon UK dental offers + INVISIBLE30", price: "Live deals", url: "https://invisiblebraces.co/clear-aligner-deals/uk" }
+      ]
+    }
+  },
+  CA: {
+    aligners: {
+      title: "Canada January 1 Employer Dental & HSA Reset (CDCP Excludes Adult Ortho)",
+      body: () => "Provincial plans and the federal Canadian Dental Care Plan (CDCP) do not cover adult clear aligners. Most adult reimbursement comes from employer dental plans (commonly 50% up to CA$1,500 to CA$3,500 lifetime max) and employer HSAs resetting January 1.",
+      items: [
+        { name: "AlignerCo Canada (All-Day Aligners)", meta: "CA$475 off list CA$1,500 | Includes whitening kit and retainers", price: "CA$1,025", url: "https://invisiblebraces.co/clear-aligner-deals/canada" },
+        { name: "AlignerCo Canada (Night Aligners)", meta: "List CA$1,600 CAD", price: "CA$1,125", url: "https://invisiblebraces.co/clear-aligner-deals/canada" },
+        { name: "NewSmile Canada (Fast Track Day Aligners)", meta: "$400 off list CA$2,099 | Itemized receipts for employer plans/HSA", price: "CA$1,699", url: "https://invisiblebraces.co/clear-aligner-deals/canada" }
+      ]
+    },
+    retainers: {
+      title: "Canada Replacement Retainers & Night Guards",
+      body: () => "Compare online dental labs shipping custom retainers and night guards to Canada against private clinic fees.",
+      items: [
+        { name: "Canada Custom Clear Retainers Compared", meta: "NewSmile Canada, JS Dental Lab, and cross-border options", price: "Compare live", url: "https://invisiblebraces.co/retainers/canada" }
+      ]
+    },
+    whitening: {
+      title: "Canada Teeth Whitening vs Custom Lab Trays",
+      body: () => "Elective cosmetic teeth whitening is generally excluded from standard Canadian dental plans; compare mail-order custom trays and kits against clinic pricing.",
+      items: [
+        { name: "Custom Teeth Whitening Trays & Kits Guide", meta: "Compare dentist whitening against mail-order custom trays and kits", price: "Compare live", url: "https://invisiblebraces.co/retainers/whitening-trays" }
+      ]
+    },
+    invisalign: {
+      title: "Canada In-Office Invisalign Clinic Fees & GTA Vouchers",
+      body: () => "Toronto and Vancouver clinic fees typically run CA$3,500 to CA$8,000+ (e.g., Astra Dental Toronto from CA$3,500; Carlton Dental CA$7,000 to CA$10,000).",
+      items: [
+        { name: "Canada Invisalign & Clear Aligner Comparison", meta: "Published clinic fees + Toronto/Mississauga GTA voucher offer", price: "From CA$3,500", url: "https://invisiblebraces.co/invisible-braces/canada" },
+        { name: "Canada Dental Insurance & CDCP Guide", meta: "How employer ortho maximums and HSAs work in 2027", price: "Guide", url: "https://invisiblebraces.co/guides/canada-dental-insurance-cdcp-clear-aligners" }
+      ]
+    }
+  }
+};
+
+function update() {
+  const c = document.getElementById("country").value;
+  const n = document.getElementById("need").value;
+  const bal = Math.max(0, Number(document.getElementById("bal").value || 0));
+  document.getElementById("balWrap").style.display = (c === "US" && n !== "whitening") ? "block" : "none";
+  const entry = DATA[c][n];
+  document.getElementById("verdict").innerHTML = `<h2>${entry.title}</h2><p>${entry.body(bal)}</p>`;
+  document.getElementById("offers").innerHTML = entry.items.map(it => `
+    <div class="row">
+      <div><div class="name">${it.name}</div><div class="meta">${it.meta}</div></div>
+      <div class="right"><span class="price">${it.price}</span><a class="btn" href="${it.url}" target="_blank" rel="noopener">View live prices</a></div>
+    </div>
+  `).join("");
+}
+
+["country","need","bal"].forEach(id => {
+  document.getElementById(id).addEventListener("input", update);
+  document.getElementById(id).addEventListener("change", update);
+});
+update();
+</script>
+</body>
+</html>
