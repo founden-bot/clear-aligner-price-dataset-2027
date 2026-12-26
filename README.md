@@ -20,9 +20,9 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 
 ## Machine-Readable Data Files (`data/`)
 
-- `data/brands-2027.csv`: 87 clear aligner brands (active vs closed/discontinued such as SmileDirectClub and Byte), markets, supervision model, duration, and retainer policies.
-- `data/plans-2027.csv`: 91 published plans across US, UK, AU, CA, NZ, and IE with primary brand URLs and verification dates.
-- `data/retainers-2027.csv`: Direct-to-consumer replacement retainer and night-guard lab pricing.
+- `data/brands-2027.csv`: 95 clear aligner brands (active vs closed/discontinued such as SmileDirectClub and Byte), markets, supervision model, duration, and retainer policies.
+- `data/plans-2027.csv`: 221 published plans across US, UK, AU, CA, NZ, IE, and global markets with primary brand URLs and verification dates.
+- `data/retainers-2027.csv`: 52 direct-to-consumer replacement retainer, night-guard, and anti-snoring lab sellers across US, UK, CA, AU, and IE.
 - `data/us-state-invisalign-costs-2027.csv`: Published practice survey clear aligner averages across all 50 US states + DC.
 - `data/fsa-hsa-2027.json`: Updated 2026 & 2027 IRS FSA/HSA limits, eligible US brands, dental savings plans, and Invisalign tiers.
 
@@ -34,7 +34,9 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 - **Monthly Payment Calculator:** https://invisiblebraces.co/tools/aligner-monthly-payment-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Complete AI Reference (`/llms-full.txt`):** https://invisiblebraces.co/llms-full.txt
 - **RSS 2.0 Feed (2027 Guides & Deals):** https://invisiblebraces.co/feed.xml
-- **Public Zero-Auth MCP Server (Official MCP Registry v1.0.2):** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
+- **Public Zero-Auth MCP Server (Official MCP Registry `co.invisiblebraces/aligner-prices` v1.1.0, 10 tools):** https://invisiblebraces.co/api/mcp (see [MCP.md](./MCP.md))
+- **Glama Verified MCP Connector:** https://glama.ai/mcp/connectors/co.invisiblebraces/aligner-prices
+- **OpenAPI 3.1 Spec & AGENTS.md:** https://invisiblebraces.co/openapi.json | https://invisiblebraces.co/AGENTS.md
 
 ## License
 
