@@ -1,6 +1,6 @@
 # January 2027 US FSA & HSA Clear Aligner Reset Guide
 
-**Last verified:** December 19, 2026 | **Source dataset:** [InvisibleBraces FSA/HSA Hub](https://invisiblebraces.co/clear-aligners-fsa-hsa?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
+**Last verified:** December 26, 2026 | **Source dataset:** [InvisibleBraces FSA/HSA Hub](https://invisiblebraces.co/clear-aligners-fsa-hsa?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
 
 ## Quick Summary: 2027 IRS FSA & HSA Rules for Orthodontics
 
@@ -35,7 +35,7 @@ Under **IRS Publication 502**, orthodontic treatment (clear aligners, at-home im
 
 If you have a smaller leftover 2026 FSA balance or want to start cautiously in January 2027:
 - **SmileSet Home Impression Kit:** $40 sale ($50 regular) ([Impression Kits Compared](https://invisiblebraces.co/guides/clear-aligner-impression-kits-compared-2027?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners))
-- **Sesame Care Cash-Price US Dental Exam:** Transparent upfront cash pricing before aligners, HSA/FSA eligible ([Online Dental Consultations Guide](https://invisiblebraces.co/guides/online-dental-consultation-before-aligners-2027?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners))
+- **Zocdoc Cash-Price US Dental Exam:** Transparent upfront cash pricing before aligners, HSA/FSA eligible ([Online Dental Consultations Guide](https://invisiblebraces.co/guides/online-dental-consultation-before-aligners-2027?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners))
 - **Custom Replacement Retainers & Night Guards:** TeethNightGuard.com (night guards from $109.99, retainers $269.99), Sentinel Mouthguards ($140.25 single arch / $208.25 full set), JS Dental Lab ($189 dual arch), SmileSet Return Retainers ($159 sale / $199 list) ([US Retainer & Night Guard Guide](https://invisiblebraces.co/guides/fsa-hsa-retainers-night-guards-2027?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners))
 
 ## Interactive Tools & Live Comparison Pages
@@ -45,3 +45,9 @@ If you have a smaller leftover 2026 FSA balance or want to start cautiously in J
 - [Interactive 2-Year Aligner Cost & FSA/HSA Calculator](https://invisiblebraces.co/tools/aligner-cost-calculator?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
 - [Monthly Payment & Financing Calculator (0% to 18% APR)](https://invisiblebraces.co/tools/aligner-monthly-payment-calculator?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
 - [Live US Clear Aligner Deals & Verified Promo Codes](https://invisiblebraces.co/clear-aligner-deals/us?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
+
+
+## Updated Dec 26, 2026: Interactive Benefit Stacker & Verified US Clinic Vouchers
+
+- **Interactive 2027 Benefit Stacker:** [invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker](https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
+- **Verified US Clinic Vouchers (9 metros, 4.0+ stars):** See [data/us-uk-clinic-vouchers-2027.csv](../data/us-uk-clinic-vouchers-2027.csv) and [Unified US/UK/Canada Jan 1 Reset Switch Guide](january-2027-us-uk-canada-dental-benefit-reset-switch-guide.md).
