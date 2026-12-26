@@ -2,6 +2,11 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+## Interactive 2027 Aligner, Retainer & FSA/HSA Cost Calculator
+
+- **[Live Interactive 2027 Calculator (GitHub Pages)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/calculator.html)**: Estimate real net out-of-pocket costs across US, UK, Canada, and Australia after January 1, 2027 IRS Health FSA ($3,500, Day-1 uniform coverage), HSA ($4,500 self / $9,000 family), and dental orthodontic benefits.
+- **[Full 2027 US FSA/HSA & Ortho Benefit Stacker on InvisibleBraces.co](https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker)**: Includes live clinic vouchers, dental savings plans, and side-by-side verified pricing across 95 brands and 52 retainer/night-guard labs.
+
 ## 2027 US, UK, Canada & Australia Buyer Reference Guides (Updated December 21, 2026)
 
 - **[2027 UK Clear Aligner, Invisalign Clinic Fees & Replacement Retainer Price Benchmark](./guides/uk-clear-aligner-invisalign-retainer-price-benchmark-2027.md)**: Verified GBP pricing across Smile Aligners (£565 both arches with `SAVE30`), Impress UK (from £1,990), Smile White (from £1,995), 8 UK city Invisalign clinic fee schedules, and 7 UK online replacement retainer labs (Venneir £99.95, The Retainer Shop £109.95, Retainer Xpress £109.98, Retainers4Life £109.99, NewSmile UK £109, Retainer Direct, Retainers at Home £139).
