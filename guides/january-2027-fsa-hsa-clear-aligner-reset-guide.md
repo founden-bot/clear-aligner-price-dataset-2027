@@ -2,6 +2,8 @@
 
 **Last verified:** December 26, 2026 | **Source dataset:** [InvisibleBraces FSA/HSA Hub](https://invisiblebraces.co/clear-aligners-fsa-hsa?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners)
 
+> **Interactive Tool:** Use the standalone [2027 Clear Aligner, Retainer & FSA/HSA Cost Calculator](../calculator.html) (US, UK, Canada, Australia) or open the full [2027 US FSA/HSA & Ortho Benefit Stacker on InvisibleBraces.co](https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker).
+
 ## Quick Summary: 2027 IRS FSA & HSA Rules for Orthodontics
 
 Under **IRS Publication 502**, orthodontic treatment (clear aligners, at-home impression kits, dental exams, custom replacement retainers, and prescription bruxism night guards) qualifies as an eligible medical and dental expense for US Health Flexible Spending Accounts (FSA) and Health Savings Accounts (HSA).
