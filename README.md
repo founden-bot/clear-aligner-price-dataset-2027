@@ -2,6 +2,10 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+## Free Embeddable 2027 Calculator Widget (English & Spanish)
+
+- **[Publisher & Clinic Embed Kit (HTML iframe)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/embed.html)**: Copy a zero-maintenance iframe widget (`https://invisiblebraces.co/embed/2027-aligner-calculator`, or `?lang=es` for Spanish) with live 50-state US clinic averages, IRS 2027 FSA ($3,500) and HSA ($4,500/$9,000) caps, and verified clear-aligner pricing. Interactive configurator at [invisiblebraces.co/embed](https://invisiblebraces.co/embed).
+
 ## Edición en Español (Estados Unidos y España, 2027)
 
 - **[Calculadora y Guía FSA/HSA 2027 en Español (Estados Unidos)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/es/)**: Límites IRS 2027 (Health FSA $3,500 desde el 1 de enero; HSA $4,500 individual / $9,000 familiar), marcas desde casa elegibles ($674 a $1,599, incluidas AlignerCo con página en español y Smiles Club con atención en español), planes de descuento dental sin espera y clínicas en la frontera de México (Tijuana y Los Algodones). Versión completa por estado en [invisiblebraces.co/es/estados-unidos/fsa-hsa-2027](https://invisiblebraces.co/es/estados-unidos/fsa-hsa-2027) y [invisiblebraces.co/es/estados-unidos/sin-seguro](https://invisiblebraces.co/es/estados-unidos/sin-seguro).
