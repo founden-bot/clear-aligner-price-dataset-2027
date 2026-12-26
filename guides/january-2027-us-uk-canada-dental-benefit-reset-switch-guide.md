@@ -11,6 +11,8 @@ On January 1, 2027, millions of employer dental plans, US Flexible Spending Acco
 
 ---
 
+> **Interactive Tool:** Use the standalone [2027 Clear Aligner, Retainer & FSA/HSA Cost Calculator](../calculator.html) (US, UK, Canada, Australia) or open the full [2027 US FSA/HSA & Ortho Benefit Stacker on InvisibleBraces.co](https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker).
+
 ## 1. United States: $3,500 Health FSA & $4,500/$9,000 HSA Reset
 
 ![US Clear Aligner and Retainer Costs After 2027 FSA/HSA Reset](../assets/us-jan2027-fsa-aligner-prices.png)
