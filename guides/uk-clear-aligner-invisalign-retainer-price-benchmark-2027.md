@@ -11,7 +11,7 @@ Published by [InvisibleBraces](https://invisiblebraces.co) (CC BY 4.0 Open Prici
 
 | Brand | Supervision Model | Verified UK Price (GBP) | Active Code / Offer | Full Review & Terms |
 |---|---|---|---|---|
-| Smile Aligners | At-home (dentist-reviewed, UK & NI) | £565 both arches / £465 one arch (list £925) | Code `NY27` | [Smile Aligners UK](https://invisiblebraces.co/brands/smile-aligners) |
+| Smile Aligners | At-home (dentist-reviewed, UK & NI) | £565 both arches / £465 one arch (list £925) | Code `INVISIBLE30` (£30 off) | [Smile Aligners UK](https://invisiblebraces.co/brands/smile-aligners) |
 | Impress UK | Hybrid (in-clinic 3D scan + app monitoring) | From £1,990 (Super Light) | New Year offer | [Impress UK](https://invisiblebraces.co/brands/impress) |
 | Smile White | Dentist-led (in-clinic UK dentist + 3D scan) | From £1,995 (Mild tier, retainers & whitening included) | £100 off via partner booking | [Smile White UK](https://invisiblebraces.co/brands/smilewhite) |
 | Smile Perfect UK | At-home (remote review) | From £424 | Seasonal sale | [Smile Perfect UK](https://invisiblebraces.co/brands/smile-perfect) |
