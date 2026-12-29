@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 US & UK Custom Night Guard Cash Prices: Dentist vs Direct Labs | InvisibleBraces</title>
+<meta name="description" content="Compare 2027 custom night guard cash prices in the US ($89 to $655 dentist avg) and UK (£64.95 to £635 hard splint, NHS Band 3 £332.10) with verified discount codes and FSA/HSA tax savings.">
+<link rel="canonical" href="https://invisiblebraces.co/retainers/night-guards">
+<style>
+  :root { --brand:#2E90FA; --brand-soft:#EAF4FE; --ink:#111827; --muted:#4B5563; --border:#E5E7EB; --bg:#FFFFFF; --surface:#F9FAFB; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:860px; margin:0 auto; padding:28px 18px 56px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-weight:700; font-size:18px; }
+  .badge { font-size:12px; color:var(--muted); background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:4px 10px; }
+  h1 { font-size:30px; line-height:1.2; margin:24px 0 10px; letter-spacing:-0.02em; }
+  .lead { font-size:16px; color:var(--muted); margin:0 0 22px; max-width:720px; }
+  .tabs { display:flex; gap:8px; margin:0 0 18px; flex-wrap:wrap; }
+  .tab { border:1px solid var(--border); background:#fff; color:var(--ink); padding:10px 16px; border-radius:10px; font-weight:600; cursor:pointer; font-size:14px; }
+  .tab.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .card { background:#fff; border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:16px 0; }
+  .kpi { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px; }
+  .kpi .lbl { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .kpi .val { font-size:22px; font-weight:700; color:var(--ink); }
+  .kpi .sub { font-size:12px; color:var(--muted); margin-top:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:0.03em; color:var(--muted); background:var(--surface); }
+  .code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--brand-soft); color:var(--ink); padding:2px 6px; border-radius:6px; font-size:12px; font-weight:600; }
+  .cta { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:10px; font-size:14px; margin-right:10px; margin-top:8px; }
+  .cta.sec { background:#fff; color:var(--ink); border:1px solid var(--border); }
+  .controls { display:flex; gap:14px; flex-wrap:wrap; align-items:center; margin-bottom:14px; font-size:14px; }
+  select { padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:14px; background:#fff; color:var(--ink); }
+  .table-wrap { overflow-x:auto; }
+  footer { margin-top:34px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="https://invisiblebraces.co/?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">
+      <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect width="64" height="64" rx="15" fill="#EAF4FE"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M14 20 L14 33 C14 47 50 47 50 33 L50 20 L41 20 L41 31 C41 39 23 39 23 31 L23 20 L14 20 Z" fill="#2E90FA"/>
+      </svg>
+      InvisibleBraces
+    </a>
+    <span class="badge">2027 Open Cash-Price Benchmark · Checked Dec 2026</span>
+  </header>
+
+  <h1>2027 US &amp; UK Custom Night Guard Cash Prices</h1>
+  <p class="lead">Compare what a dentist charges for a custom teeth-grinding night guard against direct postal dental labs in the United States and the United Kingdom, including 2027 FSA/HSA tax savings and NHS Band 3 fees.</p>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" id="tab-us" onclick="setMarket('US')">United States (USD)</button>
+    <button class="tab" id="tab-uk" onclick="setMarket('UK')">United Kingdom (GBP)</button>
+  </div>
+
+  <div id="panel-us" class="card">
+    <div class="controls">
+      <label for="us-tax"><strong>US FSA/HSA tax bracket:</strong></label>
+      <select id="us-tax" onchange="renderUS()">
+        <option value="0">Cash only (no FSA/HSA)</option>
+        <option value="22">22% tax bracket (FSA/HSA)</option>
+        <option value="24" selected>24% tax bracket (FSA/HSA)</option>
+        <option value="32">32% tax bracket (FSA/HSA)</option>
+      </select>
+    </div>
+    <div class="grid" id="us-kpis"></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Provider</th><th>Guard Type</th><th>Cash Price</th><th>Est. Net After Tax</th><th>Code / Note</th></tr></thead>
+        <tbody id="us-rows"></tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:var(--muted);">US dentist benchmarks come from Pearl/ADA fee survey data ($655 average; $430 to $1,125 typical range; Oklahoma $570, Illinois $685, California $715, New York $805, Hawaii $830). 2027 federal dental brochures (Aetna, BCBS, Delta Dental) pay 55% to 70% in-network.</p>
+    <a class="cta" href="https://invisiblebraces.co/retainers/night-guards?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">Compare All US Night Guards Live</a>
+    <a class="cta sec" href="https://invisiblebraces.co/guides/sentinel-mouthguards-vs-teethnightguard-retainers?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">Sentinel vs TeethNightGuard</a>
+  </div>
+
+  <div id="panel-uk" class="card" style="display:none;">
+    <div class="grid">
+      <div class="kpi"><div class="lbl">UK Direct Lab (By Post)</div><div class="val">from £64.95</div><div class="sub">The Retainer Shop £64.95 · Venneir £69.95</div></div>
+      <div class="kpi"><div class="lbl">UK Private Dentist Median</div><div class="val">£180</div><div class="sub">£100 to £550 across 61 UK clinics</div></div>
+      <div class="kpi"><div class="lbl">NHS England Band 3</div><div class="val">£332.10</div><div class="sub">Lab-made guard (free if exempt)</div></div>
+      <div class="kpi"><div class="lbl">Hard / Michigan Splint</div><div class="val">£635</div><div class="sub">£178 to £1,695 across 27 UK clinics</div></div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Provider</th><th>Guard Type</th><th>2027 Cash Price</th><th>Code / Details</th></tr></thead>
+        <tbody>
+          <tr><td><strong>The Retainer Shop</strong></td><td>UK postal custom night guard</td><td>£64.95</td><td>At-home impression kit</td></tr>
+          <tr><td><strong>Venneir</strong></td><td>Soft 3.0 mm night guard (£99.95 top &amp; bottom)</td><td>£69.95</td><td>Made in 1 day · 14-day fit guarantee</td></tr>
+          <tr><td><strong>SleepPro</strong></td><td>Standard 3 mm guard (upper or lower)</td><td>£75.45</td><td><span class="code">FESTIVE50</span> (10% off £50+)</td></tr>
+          <tr><td><strong>SomniShop</strong></td><td>Home-moulded boil-and-bite guard + box</td><td>£49.95</td><td>Excl. shipping</td></tr>
+          <tr><td><strong>UK Private Dentist</strong></td><td>Standard dentist-made night guard</td><td>£180.00</td><td>Median of 61 clinics (£100 to £550)</td></tr>
+          <tr><td><strong>NHS England (Band 3)</strong></td><td>Lab-made occlusal mouth guard</td><td>£332.10</td><td>Free if NHS dental care is free</td></tr>
+          <tr><td><strong>UK Private Dentist</strong></td><td>Hard occlusal / Michigan splint</td><td>£635.00</td><td>Median of 27 clinics (£178 to £1,695)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:var(--muted);">See a dentist first if your teeth are damaged or sensitive, if your jaw, face or ear hurts, or if a child grinds their teeth.</p>
+    <a class="cta" href="https://invisiblebraces.co/retainers/uk/night-guards?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">Compare All UK Night Guards Live</a>
+    <a class="cta sec" href="https://invisiblebraces.co/guides/venneir-vs-sleeppro-uk-retainers-night-guards?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">Venneir vs SleepPro UK</a>
+  </div>
+
+  <footer>
+    Published under CC BY 4.0 by <a href="https://invisiblebraces.co/?utm_source=github&utm_medium=tool&utm_campaign=night-guards-2027">InvisibleBraces</a>.
+    Open CSV: <a href="data/us-uk-night-guard-cash-prices-2027.csv">us-uk-night-guard-cash-prices-2027.csv</a> ·
+    Also compare <a href="us-uk-clear-aligners-2027.html">2027 US &amp; UK Clear Aligner Cash Prices</a> ·
+    <a href="calculator.html">2027 FSA/HSA Calculator</a>.
+  </footer>
+</div>
+<script>
+const US_DATA = [
+  { p:"ClearRetain", t:"Custom lab-made guard (by mail)", c:89.00, note:"Direct lab" },
+  { p:"TeethNightGuard.com", t:"Soft 2 mm custom guard (upper or lower)", c:109.99, code:"INVISIBLEBRACES" },
+  { p:"Sporting Smiles", t:"Custom lab-made guard (by mail)", c:110.00, note:"Direct lab" },
+  { p:"AlignerCo", t:"Custom-Fit Hard 2 mm guard (upper or lower)", c:115.00, note:"Direct lab" },
+  { p:"Smile Brilliant", t:"Custom guard package + digital record kept on file", c:122.95, note:"3-way shipping" },
+  { p:"NewSmile", t:"Custom 1 to 2 mm upper guard", c:129.00, note:"Direct lab" },
+  { p:"Sentinel Mouthguards", t:"Soft custom guard (upper or lower)", c:140.25, note:"Direct lab" },
+  { p:"SOVA Night Guard", t:"Boil-and-bite home-moulded ($29.99 MAX)", c:24.99, note:"Over-the-counter" },
+  { p:"US Dentist Average", t:"In-office custom guard ($430 to $1,125)", c:655.00, note:"ADA/Pearl fee survey" }
+];
+function setMarket(m) {
+  document.getElementById('tab-us').classList.toggle('active', m==='US');
+  document.getElementById('tab-uk').classList.toggle('active', m==='UK');
+  document.getElementById('panel-us').style.display = m==='US' ? 'block' : 'none';
+  document.getElementById('panel-uk').style.display = m==='UK' ? 'block' : 'none';
+}
+function renderUS() {
+  const rate = Number(document.getElementById('us-tax').value) / 100;
+  const dentistNet = Math.round(655 * (1 - rate));
+  const labNet = Math.round(109.99 * (1 - rate));
+  document.getElementById('us-kpis').innerHTML = `
+    <div class="kpi"><div class="lbl">Direct Lab (By Mail)</div><div class="val">from $89</div><div class="sub">TeethNightGuard $109.99 (~$${labNet} net)</div></div>
+    <div class="kpi"><div class="lbl">US Dentist Average</div><div class="val">$655</div><div class="sub">Typical $430 to $1,125 (~$${dentistNet} net)</div></div>
+    <div class="kpi"><div class="lbl">Savings vs Dentist</div><div class="val">~$${Math.round(655 - 109.99)}</div><div class="sub">Before dental insurance reimbursement</div></div>
+  `;
+  document.getElementById('us-rows').innerHTML = US_DATA.map(r => {
+    const net = (r.c * (1 - rate)).toFixed(2);
+    const extra = r.code ? `<span class="code">${r.code}</span>` : (r.note || '');
+    return `<tr><td><strong>${r.p}</strong></td><td>${r.t}</td><td>$${r.c.toFixed(2)}</td><td>$${net}</td><td>${extra}</td></tr>`;
+  }).join('');
+}
+renderUS();
+</script>
+</body>
+</html>
