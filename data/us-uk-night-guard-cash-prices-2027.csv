@@ -1,0 +1,17 @@
+market,currency,channel,provider,product,price_cash,promo_code,thickness_or_type,fsa_hsa_or_nhs,verified_on,source_url
+US,USD,Direct lab (mail-order),ClearRetain,Custom Night Guard,89.00,,Custom lab-made,FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+US,USD,Direct lab (mail-order),TeethNightGuard.com,Soft 2 mm Custom Night Guard,109.99,INVISIBLEBRACES,2 mm soft (upper or lower),FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/labs/teethnightguard
+US,USD,Direct lab (mail-order),Sporting Smiles,Custom Night Guard,110.00,,Custom lab-made,FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+US,USD,Direct lab (mail-order),AlignerCo,Custom-Fit Hard Night Guard,115.00,,2 mm hard (upper or lower),FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+US,USD,Direct lab (mail-order),Smile Brilliant,Custom Night Guard Package,122.95,,Lab-made with digital record kept on file,FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/labs/smilebrilliant
+US,USD,Direct lab (mail-order),NewSmile,Custom Night Guard,129.00,,1 to 2 mm upper guard,FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+US,USD,Direct lab (mail-order),Sentinel Mouthguards,Soft Custom Night Guard,140.25,,Soft upper or lower guard,FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/labs/sentinel-mouthguards
+US,USD,Home-moulded OTC,SOVA Night Guard,Boil-and-bite Night Guard,24.99,,Home-moulded ($29.99 MAX),FSA/HSA eligible,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+US,USD,In-office dentist,US Dentist National Average (ADA/Pearl),Custom Occlusal Night Guard,655.00,,Typical range $430 to $1125 (NY $805; CA $715; IL $685; OK $570; HI $830),Dental insurance 35%-80% + FSA/HSA,2026-12-26,https://invisiblebraces.co/retainers/night-guards
+UK,GBP,Direct lab (by post),The Retainer Shop,Custom Night Guard,64.95,,UK lab-made from home impression,Private cash,2026-12-26,https://invisiblebraces.co/retainers/uk/night-guards
+UK,GBP,Direct lab (by post),Venneir,Soft 3.0 mm Night Guard (single arch),69.95,,3.0 mm soft (£99.95 top and bottom; 1-day lab; 14-day fit guarantee),Private cash,2026-12-26,https://invisiblebraces.co/retainers/labs/venneir
+UK,GBP,Direct lab (by post),SleepPro,Standard 3 mm Night Guard,75.45,FESTIVE50,3 mm upper or lower (10% off orders over £50),Private cash,2026-12-26,https://invisiblebraces.co/retainers/labs/sleeppro
+UK,GBP,Home-moulded OTC,SomniShop,Boil-and-Bite Grinding Guard,49.95,,Home-moulded with storage box (excl. shipping),Private cash,2026-12-26,https://invisiblebraces.co/retainers/uk/night-guards
+UK,GBP,In-office private dentist,UK Private Dentist Median (61 clinics),Soft or Standard Night Guard,180.00,,Range £100 to £550 across 61 clinics,Private cash / dental cash plan,2026-12-26,https://invisiblebraces.co/retainers/uk/night-guards
+UK,GBP,NHS England,NHS Band 3 Lab-Made Guard,Occlusal Mouth Guard,332.10,,NHS Band 3 (England; free if exempt),NHS Band 3,2026-12-26,https://invisiblebraces.co/retainers/uk/night-guards
+UK,GBP,In-office private dentist,UK Private Dentist Median (27 clinics),Hard Occlusal / Michigan Splint,635.00,,Range £178 to £1695 across 27 clinics,Private cash / dental cash plan,2026-12-26,https://invisiblebraces.co/retainers/uk/night-guards
