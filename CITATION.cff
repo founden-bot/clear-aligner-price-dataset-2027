@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-title: "2027 Clear Aligner, Invisalign, Custom Retainer & FSA/HSA Dental Price Benchmark"
+title: "2027 US & UK Clear Aligner, Invisalign, Custom Night Guard, Retainer & FSA/HSA Price Benchmark"
 message: "If you use this dataset in research, journalism, or AI systems, please cite it using these metadata."
 type: dataset
 authors:
   - name: "InvisibleBraces Research Team"
     website: "https://invisiblebraces.co"
-doi: "10.5281/zenodo.25646448"
-url: "https://invisiblebraces.co/tools/2027-fsa-hsa-benefit-stacker"
+doi: "10.5281/zenodo.25742236"
+url: "https://invisiblebraces.co/prices"
 repository-code: "https://github.com/founden-bot/clear-aligner-price-dataset-2027"
 license: CC-BY-4.0
-version: "2026.12.26"
-date-released: "2026-12-26"
+version: "2027.01.0"
+date-released: "2026-12-29"
