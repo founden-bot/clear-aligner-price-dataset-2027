@@ -2,6 +2,11 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+## 2027 US & UK Cash-Price Comparators (Updated Dec 29, 2026)
+
+- **[2027 US & UK Clear Aligner Cash Prices (Interactive HTML)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/us-uk-clear-aligners-2027.html)**: US at-home plans from $529 single arch / $599 to $674 dual arch (`INVISIBLEBRACES25` on Primesmile) vs $3,995 US clinic Invisalign median; UK plans from £424 single arch / £565 dual arch (`INVISIBLE30` on Smile Aligners) vs £2,999 UK clinic Invisalign median across 170 clinics. Live pages: [US Compare](https://invisiblebraces.co/invisible-braces/us/compare) · [UK Deals](https://invisiblebraces.co/clear-aligner-deals/uk).
+- **[2027 US & UK Custom Night Guard Cash Prices (Interactive HTML)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/night-guards-us-uk-2027.html)**: US dentist average $655 ($430 to $1,125) vs direct mail-order dental labs from $89 ($109.99 TeethNightGuard with `INVISIBLEBRACES`, $115 AlignerCo, $129 NewSmile, $140.25 Sentinel); UK private dentist £180 (£635 hard splint, NHS Band 3 £332.10) vs UK postal labs from £64.95 (Venneir £69.95, SleepPro £75.45 with `FESTIVE50`). Live pages: [US Night Guards](https://invisiblebraces.co/retainers/night-guards) · [UK Night Guards](https://invisiblebraces.co/retainers/uk/night-guards) · [Markdown Guide](https://founden-bot.github.io/clear-aligner-price-dataset-2027/guides/us-uk-night-guard-cash-prices-2027.html) · [CSV](https://founden-bot.github.io/clear-aligner-price-dataset-2027/data/us-uk-night-guard-cash-prices-2027.csv).
+
 ## Free Embeddable 2027 Calculator Widget (English & Spanish)
 
 - **[Publisher & Clinic Embed Kit (HTML iframe)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/embed.html)**: Copy a zero-maintenance iframe widget (`https://invisiblebraces.co/embed/2027-aligner-calculator`, or `?lang=es` for Spanish) with live 50-state US clinic averages, IRS 2027 FSA ($3,500) and HSA ($4,500/$9,000) caps, and verified clear-aligner pricing. Interactive configurator at [invisiblebraces.co/embed](https://invisiblebraces.co/embed).
