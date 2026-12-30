@@ -2,6 +2,8 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+- **2027 Full-Course Invisalign Quote Benchmarks (US, UK, Australia, Ireland):** [invisalign-quote-full-course-2027.html](https://founden-bot.github.io/clear-aligner-price-dataset-2027/invisalign-quote-full-course-2027.html) (473 clinic fees, retainer & APR add-ons, browser-private quote checker, and `check_aligner_quote` MCP tool)
+
 ## 2027 US & UK Cash-Price Comparators (Updated Dec 29, 2026)
 
 - **[2027 US & UK Clear Aligner Cash Prices (Interactive HTML)](https://founden-bot.github.io/clear-aligner-price-dataset-2027/us-uk-clear-aligners-2027.html)**: US at-home plans from $529 single arch / $599 to $674 dual arch (`INVISIBLEBRACES25` on Primesmile) vs $3,995 US clinic Invisalign median; UK plans from £424 single arch / £565 dual arch (`INVISIBLE30` on Smile Aligners) vs £2,999 UK clinic Invisalign median across 170 clinics. Live pages: [US Compare](https://invisiblebraces.co/invisible-braces/us/compare) · [UK Deals](https://invisiblebraces.co/clear-aligner-deals/uk).
