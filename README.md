@@ -55,6 +55,7 @@ Open, source-cited benchmark dataset and **2027 buyer reference guides** publish
 
 - **Live US FSA/HSA Hub:** https://invisiblebraces.co/clear-aligners-fsa-hsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Live US Clear Aligner Deals:** https://invisiblebraces.co/clear-aligner-deals/us?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
+- **Unlocked 2027 US & UK Total Cost, FSA/HSA & Monthly Payment Calculator (New):** https://invisiblebraces.co/calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-calc (models 2027 IRS $3,500 Day-1 FSA / $4,500-$9,000 HSA + FICA tax savings, US 50-state clinic averages, UK 0% clinic finance & APR, and 2-year replacement retainers across verified US & UK options)
 - **Interactive 2-Year Cost & FSA/HSA Calculator:** https://invisiblebraces.co/tools/aligner-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Monthly Payment Calculator:** https://invisiblebraces.co/tools/aligner-monthly-payment-calculator?utm_source=github&utm_medium=readme&utm_campaign=jan2027-fsa-aligners
 - **Complete AI Reference (`/llms-full.txt`):** https://invisiblebraces.co/llms-full.txt
