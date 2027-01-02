@@ -1,4 +1,4 @@
-# InvisibleBraces Remote MCP Server (v1.2.0)
+# InvisibleBraces Remote MCP Server (v1.3.0)
 
 - **Endpoint:** `https://invisiblebraces.co/api/mcp` (Streamable HTTP, stateless, zero auth, read-only)
 - **Official MCP Registry ID:** `co.invisiblebraces/aligner-prices`
@@ -11,7 +11,7 @@
 - **Complete Markdown Reference (`/llms-full.txt`):** https://invisiblebraces.co/llms-full.txt
 - **RSS 2.0 Feed:** https://invisiblebraces.co/feed.xml
 
-## 11 Read-Only Tools
+## 12 Read-Only Tools
 
 1. `list_aligner_brands_in_country` - Active clear aligner brands and published prices across US, UK, AU, CA, NZ, DE, IE, and 20+ markets.
 2. `get_aligner_brand` - Supervision model, duration, pricing, retainers, refinements, refund terms, and FDA MAUDE safety record for one brand.
@@ -24,6 +24,7 @@
 9. `stack_2027_aligner_benefits` - Official 2027 US IRS Health FSA ($3,500; Rev. Proc. 2026-35) and HSA ($4,500 self / $9,000 family; Rev. Proc. 2026-24) benefit stacker with dental insurance or dental savings plans.
 10. `compare_retainers_and_night_guards` - Direct-lab replacement clear retainers, custom teeth-grinding night guards, and anti-snoring mouthpieces across US, UK, CA, AU, and IE.
 11. `check_aligner_quote` - Benchmark a written clinic Invisalign or clear-aligner quote against published clinic fees in the US, UK, Australia, or Ireland, estimating full-course cost when post-treatment retainers or APR financing are excluded. Evaluates quotes statelessly in memory (never stored or placed in any URL) and keeps clinical suitability with the dentist or orthodontist.
+12. `calculate_all_in_aligner_cost` - Itemized 6-layer end-to-end treatment cost calculator for US & UK (kit/scan, aligners, published refinement fees, mandatory first retainer, replacement retainers, cash vs monthly financing premium, and 2027 US FSA $3,500 / HSA $4,500-$9,000 pre-tax savings).
 
 ## Connect in Cline, Claude Desktop, Cursor, Windsurf, or Any MCP Client
 
