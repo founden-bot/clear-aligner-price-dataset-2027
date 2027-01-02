@@ -2,6 +2,7 @@
 
 Open, source-cited benchmark dataset and **2027 buyer reference guides** published by [InvisibleBraces](https://invisiblebraces.co/?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fsa-aligners) under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
+- **2027 All-In 6-Layer Clear Aligner Cost Benchmark (Updated Jan 2, 2027):** [all-in-aligner-cost-2027.html](https://founden-bot.github.io/clear-aligner-price-dataset-2027/all-in-aligner-cost-2027.html) (refinements, mandatory first retainers, ongoing replacement sets, cash vs monthly financing premium, 2027 IRS $3,500 FSA / $4,500 HSA reset, US $60 online aligner screening, interactive [All-In Calculator](https://invisiblebraces.co/tools/all-in-aligner-cost-calculator?utm_source=github&utm_medium=guide&utm_campaign=jan2027-all-in-cost), and `calculate_all_in_aligner_cost` MCP v1.3.0 tool)
 - **2027 Full-Course Invisalign Quote Benchmarks (US, UK, Australia, Ireland):** [invisalign-quote-full-course-2027.html](https://founden-bot.github.io/clear-aligner-price-dataset-2027/invisalign-quote-full-course-2027.html) (473 clinic fees, retainer & APR add-ons, browser-private quote checker, and `check_aligner_quote` MCP tool)
 
 ## 2027 US & UK Cash-Price Comparators (Updated Dec 29, 2026)
